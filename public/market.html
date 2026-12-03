@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theni Market Prices – THENI UZHAVU</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside id="app-sidebar"></aside>
+    <div class="app-content-area">
+      <header id="site-topbar"></header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container">
+            <h1 data-en="Theni District Agricultural Market Prices" data-ta="தேனி மாவட்ட வேளாண் சந்தை விலைகள்">Theni District Agricultural Market Prices</h1>
+            <p data-en="Bodinayakanur Spices Auction, Cumbum, Periyakulam, Theni, Uthamapalayam, and Andipatti markets with clear Live vs Demo Reference labels." data-ta="போடி ஏலக்காய் ஏல மையம், கம்பம், பெரியகுளம், தேனி, உத்தமபாளையம் மற்றும் ஆண்டிபட்டி சந்தை விலைகள்."></p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div id="market-guide"></div>
+            <div id="market-source-banner" style="margin-bottom:20px;"></div>
+
+            <div class="card" style="margin-bottom:20px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+                <div class="pill-group" id="market-filter-pills" style="margin:0;"></div>
+                <input type="search" id="market-search" class="form-control" style="max-width:290px;" data-placeholder-en="Search cardamom, grapes, banana..." data-placeholder-ta="ஏலக்காய், திராட்சை, வாழை எனத் தேடுங்கள்..." />
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th data-en="Crop & Photo" data-ta="பயிர் & படம்">Crop & Photo</th>
+                    <th data-en="Market Centre (Theni)" data-ta="சந்தை மையம்">Market Centre (Theni)</th>
+                    <th data-en="Unit" data-ta="அலகு">Unit</th>
+                    <th data-en="Min Price" data-ta="குறைந்த விலை">Min Price</th>
+                    <th data-en="Modal Price" data-ta="சராசரி விலை">Modal Price</th>
+                    <th data-en="Max Price" data-ta="அதிகபட்ச விலை">Max Price</th>
+                    <th data-en="Source & Date" data-ta="தரவு நிலை & தேதி">Source & Date</th>
+                  </tr>
+                </thead>
+                <tbody id="market-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="site-footer"></footer>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/market.js"></script>
+</body>
+</html>

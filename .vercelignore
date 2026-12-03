@@ -1,0 +1,11 @@
+.env
+.env.*
+.vercel
+node_modules
+uploads
+data/runtime-*.json
+data/runtime-*.json.tmp
+*.log
+*.zip
+*.pptx
+*.pdf

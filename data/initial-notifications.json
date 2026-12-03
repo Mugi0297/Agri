@@ -1,0 +1,46 @@
+[
+  {
+    "id": "NOTIF-1",
+    "type": "advisory",
+    "locality": "Cumbum & Chinnamanur",
+    "title_en": "Morning Dew Alert: Downy Mildew Vigilance in Panneer Grapes",
+    "title_ta": "காலை பனி எச்சரிக்கை: கம்பம் திராட்சையில் அடிச்சாம்பல் நோய் கண்காணிப்பு",
+    "message_en": "Due to cooler nights and high morning relative humidity in Cumbum Valley, inspect underside of pruned grape leaves and ensure timely prophylactic spray.",
+    "message_ta": "கம்பம் பள்ளத்தாக்கில் இரவு குளிர் மற்றும் காலை ஈரப்பதம் அதிகமாக உள்ளதால் திராட்சை இலைகளின் அடிப்பகுதியை தினமும் ஆய்வு செய்யவும்.",
+    "author": "Theni Horticulture Advisory Desk",
+    "created_at": "2026-11-30T07:00:00+05:30"
+  },
+  {
+    "id": "NOTIF-2",
+    "type": "scheme",
+    "locality": "All Theni District Blocks",
+    "title_en": "Samba Season Crop Insurance (PMFBY) Enrolment Reminder",
+    "title_ta": "சம்பா பருவ பயிர் காப்பீடு (PMFBY) பதிவு நினைவூட்டல்",
+    "message_en": "Farmers growing Paddy, Maize, Cotton, and Banana in Theni District are advised to verify enrolment status with their nearest PACCS or CSC before block cutoff.",
+    "message_ta": "தேனி மாவட்டத்தில் நெல், மக்காச்சோளம், பருத்தி, வாழை சாகுபடி செய்யும் விவசாயிகள் அருகிலுள்ள கூட்டுறவு வங்கி / இ-சேவை மையத்தில் பயிர் காப்பீட்டை உறுதி செய்யவும்.",
+    "author": "District Agriculture Office, Theni",
+    "created_at": "2026-11-29T10:30:00+05:30"
+  },
+  {
+    "id": "NOTIF-3",
+    "type": "tip",
+    "locality": "Periyakulam & Andipatti",
+    "title_en": "Pre-Flowering Nutrition for Periyakulam Mango Orchards",
+    "title_ta": "பெரியகுளம் மாந்தோட்டங்களில் பூக்கும் பருவ சத்து மேலாண்மை",
+    "message_en": "Foliar spray of 1% Potassium Nitrate (KNO3) or TNAU Mango Special helps synchronize flowering and reduce flower drop in December-January.",
+    "message_ta": "டிசம்பர்-ஜனவரி மாதங்களில் சீரான பூப்பிடிப்புக்கு 1% பொட்டாசியம் நைட்ரேட் அல்லது TNAU மா சிறப்பு நுண்ணூட்டம் தெளிக்கவும்.",
+    "author": "HC&RI Periyakulam Extension Tip",
+    "created_at": "2026-11-28T16:00:00+05:30"
+  },
+  {
+    "id": "NOTIF-4",
+    "type": "tip",
+    "locality": "Bodinayakanur & Megamalai",
+    "title_en": "Post-Monsoon Mulching & Trichoderma Application in Cardamom",
+    "title_ta": "மழைக்காலத்திற்குப் பிந்தைய ஏலக்காய் மூடாக்கு & டிரைக்கோடெர்மா இடுதல்",
+    "message_en": "Conserve hill soil moisture by mulching cardamom basins with fallen shade-tree leaves and applying neem-cake enriched Trichoderma.",
+    "message_ta": "மலை மண்ணில் ஈரப்பதத்தைத் தக்கவைக்க உதிர்ந்த இலைகளைக் கொண்டு மூடாக்கு இட்டு வேப்பம் பிண்ணாக்கு + டிரைக்கோடெர்மா இடவும்.",
+    "author": "Spices Advisory Unit, Bodinayakanur",
+    "created_at": "2026-11-27T11:00:00+05:30"
+  }
+]

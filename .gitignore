@@ -1,0 +1,21 @@
+# Dependencies & Secrets
+node_modules/
+.env
+.env.*
+!.env.example
+.vercel/
+*.log
+
+# Runtime uploads & mutable JSON state
+uploads/
+data/runtime-requests.json
+data/runtime-notifications.json
+data/runtime-users.json
+data/runtime-market.json
+data/runtime-schemes.json
+data/runtime-export-import-enquiries.json
+
+# Distribution archives & presentation exports
+*.zip
+*.pptx
+*.pdf

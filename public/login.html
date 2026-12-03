@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farmer Registration & Login – THENI UZHAVU</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside id="app-sidebar"></aside>
+    <div class="app-content-area">
+      <header id="site-topbar"></header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container">
+            <h1 data-en="Farmer Registration & Portal Login" data-ta="விவசாயி பதிவு & முகப்பு உள்நுழைவு">Farmer Registration & Portal Login</h1>
+            <p data-en="Create your Theni District farmer profile or sign in with a demo role account." data-ta="தேனி மாவட்ட விவசாயி கணக்கை உருவாக்கவும் அல்லது மாதிரி கணக்கில் உள்நுழையவும்."></p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div id="login-guide"></div>
+            <div id="active-session-banner" style="display:none;margin-bottom:20px;"></div>
+
+            <div class="alert alert-info" style="margin-bottom:22px;">
+              <span>ℹ️</span>
+              <div>
+                <strong data-en="Demo Session Notice:" data-ta="மாதிரி அமர்வு தகவல்:">Demo Session Notice:</strong>
+                <span data-en="Browser localStorage stores only your basic demo profile and language preference (passwords are never stored in localStorage). Server-side demo accounts use JSON files without any database." data-ta="உலாவியின் localStorage-ல் மாதிரி சுயவிவரமும் மொழி விருப்பமும் மட்டுமே சேமிக்கப்படும் (கடவுச்சொல் சேமிக்கப்படாது). தரவுத்தளம் இன்றி JSON கோப்புகள் பயன்படுத்தப்படுகின்றன."></span>
+              </div>
+            </div>
+
+            <div class="card" style="margin-bottom:24px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
+                <h2 style="font-size:1.15rem;color:var(--green-950);" data-en="1-Click Demo Role Sign-In" data-ta="ஒரே கிளிக்கில் மாதிரி உள்நுழைவு">1-Click Demo Role Sign-In</h2>
+                <span class="badge badge-amber" data-en="Demo Passcode: Theni@2026" data-ta="மாதிரி கடவுச்சொல்: Theni@2026">Demo Passcode: Theni@2026</span>
+              </div>
+              <div class="grid grid-4" id="demo-accounts-grid"></div>
+            </div>
+
+            <div class="grid grid-2">
+              <!-- Login Form -->
+              <div class="card">
+                <h2 style="margin-bottom:16px;color:var(--green-950);font-size:1.2rem;" data-en="Sign In with Account" data-ta="கணக்கில் உள்நுழைக">Sign In with Account</h2>
+                <form id="login-form" novalidate>
+                  <div class="form-group">
+                    <label class="form-label" for="login-identifier" data-en="Mobile Number or Email" data-ta="கைபேசி எண் அல்லது மின்னஞ்சல்">Mobile Number or Email</label>
+                    <input type="text" id="login-identifier" class="form-control" data-placeholder-en="e.g. 9842100101 or karthik@theniagri.demo" data-placeholder-ta="எ.கா. 9842100101 அல்லது மின்னஞ்சல்" required />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="login-password" data-en="Password" data-ta="கடவுச்சொல்">Password</label>
+                    <div style="display:flex;gap:8px;">
+                      <input type="password" id="login-password" class="form-control" data-placeholder-en="Enter password (Demo: Theni@2026)" data-placeholder-ta="கடவுச்சொல்லை உள்ளிடவும் (மாதிரி: Theni@2026)" required />
+                      <button type="button" class="btn btn-outline btn-sm toggle-pw-btn" data-target="login-password" aria-label="Show or hide password">👁️</button>
+                    </div>
+                  </div>
+                  <div id="login-error" class="alert alert-error" style="display:none;margin-bottom:14px;"></div>
+                  <div id="login-success" class="alert alert-success" style="display:none;margin-bottom:14px;"></div>
+                  <button type="submit" id="login-submit-btn" class="btn btn-primary" style="width:100%;" data-en="Sign In" data-ta="உள்நுழைக">Sign In</button>
+                </form>
+              </div>
+
+              <!-- Farmer Registration Form -->
+              <div class="card">
+                <h2 style="margin-bottom:16px;color:var(--green-950);font-size:1.2rem;" data-en="New Farmer Registration (Theni District)" data-ta="புதிய விவசாயி பதிவு (தேனி மாவட்டம்)">New Farmer Registration (Theni District)</h2>
+                <form id="register-form" novalidate>
+                  <div class="grid grid-2">
+                    <div class="form-group">
+                      <label class="form-label" for="reg-name" data-en="Farmer Full Name *" data-ta="முழு பெயர் *">Farmer Full Name *</label>
+                      <input type="text" id="reg-name" class="form-control" minlength="2" required data-placeholder-en="e.g. Murugan K." data-placeholder-ta="எ.கா. முருகன் க." />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="reg-phone" data-en="10-Digit Mobile Number *" data-ta="10 இலக்க கைபேசி எண் *">10-Digit Mobile Number *</label>
+                      <input type="tel" id="reg-phone" class="form-control" maxlength="16" required data-placeholder-en="e.g. 9876543210" data-placeholder-ta="எ.கா. 9876543210" />
+                    </div>
+                  </div>
+
+                  <div class="grid grid-2">
+                    <div class="form-group">
+                      <label class="form-label" for="reg-locality" data-i18n="common_locality">Theni Locality / Taluk *</label>
+                      <select id="reg-locality" class="form-control" required></select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="reg-soil" data-i18n="common_soil">Soil Type</label>
+                      <select id="reg-soil" class="form-control">
+                        <option value="red_loam" data-en="Red Loamy Soil" data-ta="செம்மண்">Red Loamy Soil</option>
+                        <option value="alluvial" data-en="Alluvial Soil" data-ta="வண்டல் மண்">Alluvial Soil</option>
+                        <option value="black_cotton" data-en="Black Cotton Soil" data-ta="கரிசல் மண்">Black Cotton Soil</option>
+                        <option value="forest_laterite" data-en="Hill / Forest Laterite Soil" data-ta="மலை / செம்புரை மண்">Hill / Forest Laterite Soil</option>
+                        <option value="sandy_loam" data-en="Sandy Loam Soil" data-ta="மணல் கலந்த செம்மண்">Sandy Loam Soil</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="grid grid-2">
+                    <div class="form-group">
+                      <label class="form-label" for="reg-acres" data-en="Farm Size (Acres)" data-ta="நில அளவு (ஏக்கர்)">Farm Size (Acres)</label>
+                      <input type="number" id="reg-acres" class="form-control" step="0.5" min="0.5" max="500" value="2.5" />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="reg-crops" data-en="Main Crops" data-ta="முக்கிய பயிர்கள்">Main Crops</label>
+                      <input type="text" id="reg-crops" class="form-control" data-placeholder-en="Banana, Grapes, Paddy" data-placeholder-ta="வாழை, திராட்சை, நெல்" />
+                    </div>
+                  </div>
+
+                  <div class="grid grid-2">
+                    <div class="form-group">
+                      <label class="form-label" for="reg-email" data-en="Email (Optional)" data-ta="மின்னஞ்சல் (விருப்பம்)">Email (Optional)</label>
+                      <input type="email" id="reg-email" class="form-control" data-placeholder-en="farmer@example.com" data-placeholder-ta="farmer@example.com" />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="reg-password" data-en="Create Password (min 6 chars) *" data-ta="கடவுச்சொல் (குறைந்தது 6 எழுத்து) *">Create Password *</label>
+                      <div style="display:flex;gap:8px;">
+                        <input type="password" id="reg-password" class="form-control" minlength="6" required data-placeholder-en="At least 6 characters" data-placeholder-ta="குறைந்தது 6 எழுத்துகள்" />
+                        <button type="button" class="btn btn-outline btn-sm toggle-pw-btn" data-target="reg-password" aria-label="Show or hide password">👁️</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="register-error" class="alert alert-error" style="display:none;margin-bottom:14px;"></div>
+                  <div id="register-success" class="alert alert-success" style="display:none;margin-bottom:14px;"></div>
+                  <button type="submit" id="register-submit-btn" class="btn btn-primary" style="width:100%;" data-en="Register Theni Farmer Account" data-ta="விவசாயி கணக்கை பதிவு செய்க">Register Theni Farmer Account</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="site-footer"></footer>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/login.js"></script>
+</body>
+</html>

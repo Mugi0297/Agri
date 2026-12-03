@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agricultural Export & Import – THENI UZHAVU</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside id="app-sidebar"></aside>
+    <div class="app-content-area">
+      <header id="site-topbar"></header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container">
+            <h1 data-en="Agricultural Export & Import – Theni District" data-ta="வேளாண் ஏற்றுமதி & இறக்குமதி – தேனி மாவட்டம்">Agricultural Export & Import – Theni District</h1>
+            <p data-en="Separate export and import dashboards, official authority references, product guides, and private enquiry tracking for Theni agriculture." data-ta="தேனி வேளாண்மைக்கான தனித்த ஏற்றுமதி மற்றும் இறக்குமதி டாஷ்போர்டுகள், அதிகாரப்பூர்வ அமைப்புகளின் குறிப்புகள், பொருள் வழிகாட்டிகள் மற்றும் தனிப்பட்ட விசாரணை நிலை."></p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div id="ei-guide"></div>
+            <div id="ei-disclaimer-banner" style="margin-bottom:20px;"></div>
+
+            <!-- Dashboard Summary -->
+            <div class="grid grid-4 ei-dashboard-stats" style="margin-bottom:22px;" id="ei-stats-grid"></div>
+
+            <!-- Tabs & Search/Filters -->
+            <div class="card" style="margin-bottom:22px;">
+              <div class="pill-group" id="ei-mode-tabs" style="margin-bottom:14px;">
+                <button type="button" class="pill-btn active" data-tab="all" data-en="📊 Export & Import Overview" data-ta="📊 முழு விவரம்">📊 Export & Import Overview</button>
+                <button type="button" class="pill-btn" data-tab="export" data-en="🚢 A. Agricultural Export" data-ta="🚢 அ. வேளாண் ஏற்றுமதி">🚢 A. Agricultural Export</button>
+                <button type="button" class="pill-btn" data-tab="import" data-en="📦 B. Agricultural Import" data-ta="📦 ஆ. வேளாண் இறக்குமதி">📦 B. Agricultural Import</button>
+              </div>
+
+              <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+                <input type="search" id="ei-search" class="form-control" style="flex:1;min-width:220px;" data-placeholder-en="Search products, categories, countries..." data-placeholder-ta="பொருள், வகை, நாடுகளைத் தேடுங்கள்..." />
+                <select id="ei-category" class="form-control" style="width:auto;">
+                  <option value="all" data-en="All Categories" data-ta="அனைத்துப் பிரிவுகள்">All Categories</option>
+                  <option value="fruits" data-en="Fresh Fruits" data-ta="பழங்கள்">Fresh Fruits</option>
+                  <option value="spices" data-en="Spices & Plantation" data-ta="நறுமணப் & தோட்டப் பயிர்கள்">Spices & Plantation</option>
+                  <option value="coffee" data-en="Coffee" data-ta="காபி">Coffee</option>
+                  <option value="coconut" data-en="Coconut Products" data-ta="தேங்காய் பொருட்கள்">Coconut Products</option>
+                  <option value="vegetables" data-en="Fresh Vegetables" data-ta="காய்கறிகள்">Fresh Vegetables</option>
+                  <option value="inputs" data-en="Specialty Fertilizers" data-ta="சிறப்பு உரங்கள்">Specialty Fertilizers</option>
+                  <option value="seeds" data-en="Seeds & Planting Material" data-ta="விதைகள் & கன்றுகள்">Seeds & Planting Material</option>
+                  <option value="machinery" data-en="Agri Machinery & Cold Chain" data-ta="வேளாண் இயந்திரங்கள்">Agri Machinery & Cold Chain</option>
+                  <option value="irrigation" data-en="Irrigation Equipment" data-ta="பாசனக் கருவிகள்">Irrigation Equipment</option>
+                  <option value="technology" data-en="Agricultural Technology" data-ta="வேளாண் தொழில்நுட்பம்">Agricultural Technology</option>
+                  <option value="crop-protection" data-en="Crop Protection (Regulated)" data-ta="பயிர் பாதுகாப்பு (கட்டுப்பாடு)">Crop Protection (Regulated)</option>
+                </select>
+                <select id="ei-country" class="form-control" style="width:auto;">
+                  <option value="all" data-en="All Countries" data-ta="அனைத்து நாடுகள்">All Countries</option>
+                  <option value="uae" data-en="United Arab Emirates" data-ta="ஐக்கிய அரபு அமீரகம்">United Arab Emirates</option>
+                  <option value="usa" data-en="United States" data-ta="அமெரிக்கா">United States</option>
+                  <option value="uk" data-en="United Kingdom" data-ta="ஐக்கிய இராச்சியம்">United Kingdom</option>
+                  <option value="eu" data-en="European Union" data-ta="ஐரோப்பிய ஒன்றியம்">European Union</option>
+                  <option value="singapore" data-en="Singapore" data-ta="சிங்கப்பூர்">Singapore</option>
+                  <option value="japan" data-en="Japan" data-ta="ஜப்பான்">Japan</option>
+                  <option value="netherlands" data-en="Netherlands" data-ta="நெதர்லாந்து">Netherlands</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- SECTION A: AGRICULTURAL EXPORT -->
+            <div id="ei-export-section">
+              <div class="section-header" style="margin-bottom:16px;">
+                <div>
+                  <span class="section-kicker" data-en="Section A • Export Guide" data-ta="பிரிவு அ • ஏற்றுமதி வழிகாட்டி">Section A • Export Guide</span>
+                  <h2 class="section-title" data-en="Exportable Theni Products & Quality Requirements" data-ta="தேனி ஏற்றுமதிப் பொருட்கள் & தர நிபந்தனைகள்">Exportable Theni Products & Quality Requirements</h2>
+                </div>
+              </div>
+              <h3 class="ei-subheading" data-en="Export products" data-ta="ஏற்றுமதிப் பொருட்கள்">Export products</h3>
+              <div id="ei-export-grid" class="grid grid-2 ei-product-grid" style="margin-bottom:26px;"></div>
+
+              <div class="grid grid-2" style="margin-bottom:26px;align-items:start;">
+                <div class="card">
+                  <h3 style="margin-bottom:12px;" data-en="Step-by-Step Export Process" data-ta="படிப்படியான ஏற்றுமதி செயல்முறை">Step-by-Step Export Process</h3>
+                  <div id="ei-export-steps" style="display:flex;flex-direction:column;gap:10px;"></div>
+                </div>
+
+                <div class="card">
+                  <h3 style="margin-bottom:12px;" data-en="Country-Wise Export Requirements & Logistics" data-ta="நாடு வாரியான ஏற்றுமதி விதிகள் & போக்குவரத்து">Country-Wise Export Requirements & Logistics</h3>
+                  <div id="ei-countries-list" style="display:flex;flex-direction:column;gap:10px;"></div>
+                  <div class="alert alert-info" style="margin-top:12px;font-size:0.84rem;">
+                    <span>🚢</span>
+                    <div data-en="Confirm available routes, cold-chain capacity, port handling and transit time with a licensed freight forwarder before accepting a shipment." data-ta="சரக்கை ஏற்கும் முன் உரிமம் பெற்ற சரக்கு முகவரிடம் போக்குவரத்து வழி, குளிர்சங்கிலி வசதி, துறைமுக கையாளுதல் மற்றும் பயண நேரத்தை உறுதிப்படுத்தவும்."></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Export Documentation Checklist + Export Enquiry Form -->
+              <div class="grid grid-2" style="margin-bottom:32px;align-items:start;">
+                <div class="card">
+                  <h3 style="margin-bottom:12px;" data-en="Export Documentation Checklist" data-ta="ஏற்றுமதி ஆவண சரிபார்ப்புப் பட்டியல்">Export Documentation Checklist</h3>
+                  <div id="ei-export-checklist" style="display:flex;flex-direction:column;gap:8px;font-size:0.88rem;"></div>
+                </div>
+
+                <div class="card">
+                  <h3 style="margin-bottom:12px;" data-en="Export enquiry" data-ta="ஏற்றுமதி விசாரணை">Export enquiry</h3>
+                  <form id="ei-export-form">
+                    <div class="grid grid-2">
+                      <div class="form-group">
+                        <label class="form-label" for="exp-name" data-en="Farmer / FPO / Business Name *" data-ta="விவசாயி / FPO / நிறுவனப் பெயர் *">Farmer / FPO / Business Name *</label>
+                        <input type="text" id="exp-name" class="form-control" required data-placeholder-en="e.g. Cumbum Grape Growers FPO" data-placeholder-ta="எ.கா. கம்பம் திராட்சை உழவர் நிறுவனம்" />
+                      </div>
+                      <div class="form-group">
+                        <label class="form-label" for="exp-phone" data-en="Phone or email *" data-ta="தொலைபேசி அல்லது மின்னஞ்சல் *">Phone or email *</label>
+                        <input type="text" id="exp-phone" class="form-control" required autocomplete="tel email" />
+                      </div>
+                    </div>
+                    <div class="grid grid-2">
+                      <div class="form-group">
+                        <label class="form-label" for="exp-product" data-en="Product to Export *" data-ta="ஏற்றுமதி செய்யும் பொருள் *">Product to Export *</label>
+                        <input type="text" id="exp-product" class="form-control" required data-placeholder-en="e.g. Grand Naine Banana / Cardamom" data-placeholder-ta="எ.கா. வாழை / ஏலக்காய்" />
+                      </div>
+                      <div class="form-group">
+                        <label class="form-label" for="exp-country" data-en="Target Country" data-ta="இலக்கு நாடு">Target Country</label>
+                        <input type="text" id="exp-country" class="form-control" required data-placeholder-en="e.g. United Arab Emirates" data-placeholder-ta="எ.கா. ஐக்கிய அரபு அமீரகம்" />
+                      </div>
+                    </div>
+                    <div class="grid grid-2">
+                      <div class="form-group">
+                        <label class="form-label" for="exp-qty" data-en="Quantity *" data-ta="அளவு *">Quantity *</label>
+                        <input type="number" id="exp-qty" class="form-control" min="0.001" step="0.001" required />
+                      </div>
+                      <div class="form-group">
+                        <label class="form-label" for="exp-unit" data-en="Unit *" data-ta="அலகு *">Unit *</label>
+                        <select id="exp-unit" class="form-control" required>
+                          <option value="kg">kg</option><option value="tonne">tonne</option><option value="box">box</option><option value="piece">piece</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="exp-price" data-en="Expected price (optional, INR per unit)" data-ta="எதிர்பார்க்கும் விலை (விருப்பம், அலகிற்கு ரூபாய்)">Expected price (optional, INR per unit)</label>
+                      <input type="number" id="exp-price" class="form-control" min="0" step="0.01" />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="exp-quality" data-en="Quality details *" data-ta="தர விவரங்கள் *">Quality details *</label>
+                      <textarea id="exp-quality" class="form-control" rows="2" required maxlength="3000"></textarea>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="exp-notes" data-en="Additional requirements" data-ta="கூடுதல் தேவைகள்">Additional requirements</label>
+                      <textarea id="exp-notes" class="form-control" rows="2" maxlength="3000"></textarea>
+                    </div>
+                    <div id="exp-form-feedback" style="display:none;margin-bottom:10px;"></div>
+                    <button type="submit" class="btn btn-primary" style="width:100%;" data-en="Submit export enquiry" data-ta="ஏற்றுமதி விசாரணையைச் சமர்ப்பிக்கவும்">Submit export enquiry</button>
+                  </form>
+                </div>
+              </div>
+            </div>
+
+            <!-- SECTION B: AGRICULTURAL IMPORT -->
+            <div id="ei-import-section">
+              <div class="section-header" style="margin-bottom:16px;">
+                <div>
+                  <span class="section-kicker" data-en="Section B • Import Guide" data-ta="பிரிவு ஆ • இறக்குமதி வழிகாட்டி">Section B • Import Guide</span>
+                  <h2 class="section-title" data-en="Agricultural Inputs, Seeds & Machinery Import Guidance" data-ta="வேளாண் இடுபொருட்கள், விதைகள் & இயந்திர இறக்குமதி வழிகாட்டி">Agricultural Inputs, Seeds & Machinery Import Guidance</h2>
+                </div>
+              </div>
+              <h3 class="ei-subheading" data-en="Import products" data-ta="இறக்குமதிப் பொருட்கள்">Import products</h3>
+              <div id="ei-import-grid" class="grid grid-3 ei-product-grid" style="margin-bottom:26px;"></div>
+
+              <div class="grid grid-2" style="margin-bottom:28px;align-items:start;">
+                <div class="card">
+                  <h3 style="margin-bottom:12px;" data-en="Step-by-Step Import & Customs Process" data-ta="படிப்படியான இறக்குமதி & சுங்க செயல்முறை">Step-by-Step Import & Customs Process</h3>
+                  <div id="ei-import-steps" style="display:flex;flex-direction:column;gap:10px;"></div>
+                </div>
+
+                <div class="card">
+                  <h3 style="margin-bottom:12px;" data-en="Import enquiry" data-ta="இறக்குமதி விசாரணை">Import enquiry</h3>
+                  <form id="ei-import-form">
+                    <div class="grid grid-2">
+                      <div class="form-group">
+                        <label class="form-label" for="imp-name" data-en="Contact / Business Name *" data-ta="தொடர்பாளர் / நிறுவனப் பெயர் *">Contact / Business Name *</label>
+                        <input type="text" id="imp-name" class="form-control" required data-placeholder-en="e.g. Periyakulam Agri Inputs" data-placeholder-ta="எ.கா. பெரியகுளம் வேளாண் அங்காடி" />
+                      </div>
+                      <div class="form-group">
+                        <label class="form-label" for="imp-phone" data-en="Phone or email *" data-ta="தொலைபேசி அல்லது மின்னஞ்சல் *">Phone or email *</label>
+                        <input type="text" id="imp-phone" class="form-control" required autocomplete="tel email" />
+                      </div>
+                    </div>
+                    <div class="grid grid-2">
+                      <div class="form-group">
+                        <label class="form-label" for="imp-product" data-en="Input / Machinery Required *" data-ta="தேவையான இடுபொருள் / இயந்திரம் *">Input / Machinery Required *</label>
+                        <input type="text" id="imp-product" class="form-control" required maxlength="180" data-placeholder-en="e.g. Drip irrigation filter" data-placeholder-ta="எ.கா. சொட்டுநீர் வடிகட்டி" />
+                      </div>
+                      <div class="form-group">
+                        <label class="form-label" for="imp-category" data-en="Product category *" data-ta="பொருள் வகை *">Product category *</label>
+                        <select id="imp-category" class="form-control" required>
+                          <option value="machinery" data-en="Machinery & equipment" data-ta="இயந்திரங்கள் மற்றும் கருவிகள்">Machinery & equipment</option>
+                          <option value="irrigation" data-en="Irrigation equipment" data-ta="பாசனக் கருவிகள்">Irrigation equipment</option>
+                          <option value="inputs" data-en="Fertilizers" data-ta="உரங்கள்">Fertilizers</option>
+                          <option value="seeds" data-en="Seeds & planting material" data-ta="விதைகள் மற்றும் நடவுப் பொருட்கள்">Seeds & planting material</option>
+                          <option value="crop-protection" data-en="Crop protection (regulated)" data-ta="பயிர் பாதுகாப்பு (கட்டுப்பாட்டுக்குட்பட்டது)">Crop protection (regulated)</option>
+                          <option value="technology" data-en="Agricultural technology" data-ta="வேளாண் தொழில்நுட்பம்">Agricultural technology</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="grid grid-2">
+                      <div class="form-group">
+                        <label class="form-label" for="imp-qty" data-en="Required quantity *" data-ta="தேவையான அளவு *">Required quantity *</label>
+                        <input type="number" id="imp-qty" class="form-control" min="0.001" step="0.001" required />
+                      </div>
+                      <div class="form-group">
+                        <label class="form-label" for="imp-unit" data-en="Unit *" data-ta="அலகு *">Unit *</label>
+                        <select id="imp-unit" class="form-control" required>
+                          <option value="piece">piece</option><option value="set">set</option><option value="kg">kg</option><option value="tonne">tonne</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="imp-country" data-en="Country of origin *" data-ta="பிறப்பிடம் நாடு *">Country of origin *</label>
+                      <input type="text" id="imp-country" class="form-control" required maxlength="120" data-placeholder-en="e.g. Japan" data-placeholder-ta="எ.கா. ஜப்பான்" />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="imp-budget" data-en="Estimated budget (optional, INR)" data-ta="உத்தேச செலவு (விருப்பம், ரூபாய்)">Estimated budget (optional, INR)</label>
+                      <input type="number" id="imp-budget" class="form-control" min="0" step="0.01" />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="imp-notes" data-en="Additional requirements" data-ta="கூடுதல் தேவைகள்">Additional requirements</label>
+                      <textarea id="imp-notes" class="form-control" rows="2" maxlength="3000"></textarea>
+                    </div>
+                    <div id="imp-form-feedback" style="display:none;margin-bottom:10px;"></div>
+                    <button type="submit" class="btn btn-primary" style="width:100%;" data-en="Submit import enquiry" data-ta="இறக்குமதி விசாரணையைச் சமர்ப்பிக்கவும்">Submit import enquiry</button>
+                  </form>
+                </div>
+              </div>
+
+              <div class="card ei-country-section">
+                <h3 data-en="Potential countries of origin and Indian import checks" data-ta="சாத்தியமான மூல நாடுகள் மற்றும் இந்திய இறக்குமதி சரிபார்ப்புகள்">Potential countries of origin and Indian import checks</h3>
+                <p class="ei-muted" data-en="Country names indicate possible origins mentioned in general product references, not verified suppliers or a claim that products are freely importable." data-ta="நாட்டு பெயர்கள் பொதுப் பொருள் குறிப்புகளில் உள்ள சாத்தியமான மூல இடங்கள் மட்டுமே; சரிபார்க்கப்பட்ட சப்ளையர்கள் அல்ல, சுதந்திர இறக்குமதிக்கான உறுதியும் அல்ல.">Country names indicate possible origins mentioned in general product references, not verified suppliers or a claim that products are freely importable.</p>
+                <div id="ei-import-countries" class="ei-country-grid"></div>
+              </div>
+            </div>
+
+            <section id="ei-enquiry-dashboard" class="card ei-enquiry-dashboard" style="margin-bottom:24px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+                <div>
+                  <h2 class="section-title" data-en="My enquiries" data-ta="எனது விசாரணைகள்">My enquiries</h2>
+                  <p data-en="Sign in to submit enquiries and track their status. Your records are private to your account." data-ta="விசாரணையைச் சமர்ப்பித்து நிலையைப் பார்க்க உள்நுழையவும். உங்கள் பதிவுகளை உங்கள் கணக்கு மட்டுமே பார்க்க முடியும்.">Sign in to submit enquiries and track their status. Your records are private to your account.</p>
+                </div>
+                <button type="button" class="btn btn-sm btn-outline" id="ei-refresh-enquiries" data-en="Refresh" data-ta="புதுப்பி">Refresh</button>
+              </div>
+              <div id="ei-enquiries-list" class="ei-enquiries-list" aria-live="polite"></div>
+            </section>
+
+            <section id="ei-admin-panel" class="card ei-admin-panel" style="display:none;margin-bottom:24px;">
+              <h2 class="section-title" data-en="Administrator enquiry review" data-ta="நிர்வாகி விசாரணை ஆய்வு">Administrator enquiry review</h2>
+              <div id="ei-admin-enquiries" class="ei-enquiries-list"></div>
+            </section>
+
+            <!-- Authorities & FAQs -->
+            <div class="grid grid-2" style="margin-bottom:24px;align-items:start;">
+              <div class="card">
+                <h3 style="margin-bottom:12px;" data-en="Official Indian Export & Import Authorities" data-ta="அதிகாரப்பூர்வ இந்திய ஏற்றுமதி & இறக்குமதி அமைப்புகள்">Official Indian Export & Import Authorities</h3>
+                <div id="ei-authorities-list" style="display:flex;flex-direction:column;gap:10px;"></div>
+              </div>
+
+              <div id="ei-detail-panel" class="card ei-detail-panel" style="display:none;" role="dialog" aria-modal="true" aria-labelledby="ei-detail-title"></div>
+            </div>
+
+            <div class="card">
+              <h3 style="margin-bottom:12px;" data-en="Frequently Asked Questions (Export & Import)" data-ta="அடிக்கடி கேட்கப்படும் கேள்விகள் (ஏற்றுமதி & இறக்குமதி)">Frequently Asked Questions (Export & Import)</h3>
+              <div id="ei-faqs-list" class="grid grid-3"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="site-footer"></footer>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/export-import.js"></script>
+</body>
+</html>

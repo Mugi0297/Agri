@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farmer Dashboard – THENI UZHAVU</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside id="app-sidebar"></aside>
+    <div class="app-content-area">
+      <header id="site-topbar"></header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;">
+            <div>
+              <h1 id="farmer-greeting" data-en="Farmer Dashboard" data-ta="விவசாயி முகப்பு">Farmer Dashboard</h1>
+              <p id="farmer-subtitle" data-en="Your daily Theni farm summary: weather, saved crops, market snapshot, and tips." data-ta="உங்கள் தேனி பண்ணை சுருக்கம்: இன்றைய வானிலை, பரிந்துரைக்கப்பட்ட பயிர்கள், சந்தை விலைகள் மற்றும் குறிப்புகள்."></p>
+            </div>
+            <div id="farmer-auth-cta"></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div id="farmer-dash-guide"></div>
+
+            <!-- Farmer Location + Summary -->
+            <div class="grid grid-4" style="margin-bottom:24px;">
+              <div class="stat-card">
+                <div class="stat-label" data-en="Farmer Location" data-ta="விவசாயி பகுதி">Farmer Location</div>
+                <div class="stat-value" id="stat-locality" style="font-size:1.2rem;margin-top:4px;">Theni</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-label" data-en="Farm Area & Soil" data-ta="நில அளவு & மண்">Farm Area & Soil</div>
+                <div class="stat-value" id="stat-farm" style="font-size:1.15rem;margin-top:4px;">2.5 Ac</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-label" data-en="Recommended Crops Saved" data-ta="சேமித்த பயிர்கள்">Recommended Crops Saved</div>
+                <div class="stat-value" id="stat-saved-crops">0</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-label" data-en="Assistance Requests" data-ta="உதவி கோரிக்கைகள்">Assistance Requests</div>
+                <div class="stat-value" id="stat-requests">0</div>
+              </div>
+            </div>
+
+            <!-- Quick Access Modules -->
+            <div class="card" style="margin-bottom:24px;">
+              <h3 style="margin-bottom:14px;" data-en="Quick Access Modules" data-ta="விரைவு அணுகல் சேவைகள்">Quick Access Modules</h3>
+              <div class="grid grid-4" id="dash-quick-modules"></div>
+            </div>
+
+            <!-- Today's Weather & Recommended Crops -->
+            <div class="grid grid-2" style="margin-bottom:24px;">
+              <div class="card">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                  <h3 data-en="Today's Weather" data-ta="இன்றைய வானிலை">Today's Weather</h3>
+                  <a href="weather.html" class="btn btn-sm btn-outline" data-en="7-Day Forecast" data-ta="7 நாள் வானிலை">7-Day Forecast</a>
+                </div>
+                <div id="farmer-weather-panel" data-i18n="common_loading">Loading...</div>
+              </div>
+
+              <div class="card">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                  <h3 data-en="Recommended Crops" data-ta="பரிந்துரைக்கப்பட்ட பயிர்கள்">Recommended Crops</h3>
+                  <a href="crop-recommendation.html" class="btn btn-sm btn-primary" data-en="+ Find Crops" data-ta="+ பயிர் தேடுக">+ Find Crops</a>
+                </div>
+                <div id="farmer-saved-crops-list" style="display:flex;flex-direction:column;gap:10px;"></div>
+              </div>
+            </div>
+
+            <!-- Latest Market Prices & Announcements/Tips -->
+            <div class="grid grid-2">
+              <div class="card">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                  <h3 data-en="Latest Market Prices" data-ta="சமீபத்திய சந்தை விலைகள்">Latest Market Prices</h3>
+                  <a href="market.html" class="btn btn-sm btn-outline" data-en="All Markets →" data-ta="அனைத்து சந்தைகள் →">All Markets →</a>
+                </div>
+                <div id="farmer-market-list" style="display:flex;flex-direction:column;gap:10px;"></div>
+              </div>
+
+              <div class="card">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                  <h3 data-en="Announcements & Farming Tips" data-ta="வேளாண் அறிவிப்புகள் & குறிப்புகள்">Announcements & Farming Tips</h3>
+                  <a href="farmer-assistance.html" class="btn btn-sm btn-outline" data-en="Ask Officer →" data-ta="உதவி கோருக →">Ask Officer →</a>
+                </div>
+                <div id="farmer-tips-grid" style="display:flex;flex-direction:column;gap:10px;"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="site-footer"></footer>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/farmer-dashboard.js"></script>
+</body>
+</html>

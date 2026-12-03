@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crop Disease Detection – THENI UZHAVU</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside id="app-sidebar"></aside>
+    <div class="app-content-area">
+      <header id="site-topbar"></header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container">
+            <h1 data-en="Crop Disease Detection" data-ta="பயிர் நோய் கண்டறிதல்">Crop Disease Detection</h1>
+            <p data-en="Upload or capture a crop leaf photo for AI inspection, or explore the verified Theni crop disease Reference Library." data-ta="பயிர் இலையின் புகைப்படத்தைப் பதிவேற்றி ஆய்வு செய்யுங்கள் அல்லது தேனி மாவட்ட நோய் குறிப்பு நூலகத்தைப் பாருங்கள்."></p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div id="disease-guide"></div>
+            <div id="vision-status-banner" style="margin-bottom:20px;"></div>
+
+            <!-- Sample Healthy vs Diseased Leaf Visual Reference -->
+            <div class="grid grid-2" style="margin-bottom:24px;">
+              <div class="card" style="display:flex;gap:14px;align-items:center;">
+                <img src="images/leaf-healthy.jpg" alt="Healthy green crop leaf sample" style="width:120px;height:90px;object-fit:cover;border-radius:10px;flex-shrink:0;" />
+                <div>
+                  <span class="badge badge-green" style="margin-bottom:4px;" data-en="Healthy Leaf Sample" data-ta="ஆரோக்கியமான இலை மாதிரி">Healthy Leaf Sample</span>
+                  <p style="font-size:0.84rem;color:var(--slate-700);" data-en="Uniform green colour, clean surface, no brown spots, yellow halos, or white powdery patches." data-ta="சீரான பச்சை நிறம், பழுப்புப் புள்ளிகள் அல்லது வெள்ளை பூஞ்சணப் படலம் இன்றி ஆரோக்கியமாக இருக்கும்."></p>
+                </div>
+              </div>
+              <div class="card" style="display:flex;gap:14px;align-items:center;">
+                <img src="images/leaf-diseased.jpg" alt="Diseased leaf showing fungal spots and yellow halos" style="width:120px;height:90px;object-fit:cover;border-radius:10px;flex-shrink:0;" />
+                <div>
+                  <span class="badge badge-amber" style="margin-bottom:4px;" data-en="Diseased Leaf Sample" data-ta="நோய் தாக்கிய இலை மாதிரி">Diseased Leaf Sample</span>
+                  <p style="font-size:0.84rem;color:var(--slate-700);" data-en="Watch for brown spots, yellow edges, curling, or mildew under the leaf before applying treatment." data-ta="மருந்து தெளிப்பதற்கு முன் பழுப்புப் புள்ளிகள், மஞ்சள் வளையம் அல்லது இலை சுருக்கம் உள்ளதா எனச் சரிபார்க்கவும்."></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-2" style="align-items:start;">
+              <div class="card">
+                <h3 style="margin-bottom:14px;" data-en="Upload or Capture Leaf Photo" data-ta="இலைப் புகைப்படம் பதிவேற்றவும்">Upload or Capture Leaf Photo</h3>
+                <form id="disease-form" novalidate>
+                  <div class="grid grid-2">
+                    <div class="form-group">
+                      <label class="form-label" for="dis-locality" data-i18n="common_locality">Theni Locality</label>
+                      <select id="dis-locality" class="form-control"></select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="dis-crop" data-en="Crop Name" data-ta="பயிர் பெயர்">Crop Name</label>
+                      <select id="dis-crop" class="form-control">
+                        <option value="Banana" data-en="Banana" data-ta="வாழை">Banana</option>
+                        <option value="Panneer Grapes" data-en="Panneer Grapes" data-ta="பன்னீர் திராட்சை">Panneer Grapes</option>
+                        <option value="Cardamom" data-en="Cardamom" data-ta="ஏலக்காய்">Cardamom</option>
+                        <option value="Mango" data-en="Mango" data-ta="மாம்பழம்">Mango</option>
+                        <option value="Paddy" data-en="Paddy" data-ta="நெல்">Paddy</option>
+                        <option value="Tomato" data-en="Tomato" data-ta="தக்காளி">Tomato</option>
+                        <option value="Other" data-en="Other Theni Crop" data-ta="பிற தேனி பயிர்">Other Theni Crop</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="dropzone" id="dis-dropzone">
+                    <input type="file" id="dis-file" accept="image/jpeg,image/png,image/webp" hidden />
+                    <input type="file" id="dis-camera-file" accept="image/*" capture="environment" hidden />
+                    <div style="font-size:2rem;margin-bottom:6px;">📷</div>
+                    <strong data-en="Click or drag & drop a leaf photo (JPG, PNG, WEBP • max 4 MB)" data-ta="இலைப் புகைப்படத்தைத் தேர்ந்தெடுக்கவும் (JPG, PNG, WEBP • அதிகபட்சம் 4 MB)">Click or drag & drop a leaf photo</strong>
+                    <div id="dis-preview-wrap" style="margin-top:14px;display:none;">
+                      <img id="dis-preview-img" alt="Selected crop leaf preview" style="max-height:220px;margin:0 auto;border-radius:10px;border:1px solid var(--slate-200);" />
+                      <div id="dis-file-name" style="font-size:0.82rem;color:var(--slate-600);margin-top:6px;"></div>
+                    </div>
+                  </div>
+
+                  <div id="dis-validation-error" class="alert alert-error" style="display:none;margin-top:12px;"></div>
+
+                  <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;">
+                    <button type="button" id="dis-camera-btn" class="btn btn-outline" data-en="📸 Take Photo" data-ta="📸 கேமரா மூலம் எடுக்க">📸 Take Photo</button>
+                    <button type="submit" id="dis-submit-btn" class="btn btn-primary" style="flex:1;" data-en="Analyze Leaf Photo" data-ta="இலையை ஆய்வு செய்க">Analyze Leaf Photo</button>
+                  </div>
+                </form>
+              </div>
+
+              <div class="card">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:14px;">
+                  <h3 data-en="Diagnosis & Guidance Result" data-ta="ஆய்வு & வழிகாட்டுதல் முடிவு">Diagnosis & Guidance Result</h3>
+                  <button type="button" id="dis-reset-btn" class="btn btn-sm btn-outline" style="display:none;" data-en="Analyze Another Image" data-ta="மற்றொரு படத்தை ஆய்வு செய்க">Analyze Another Image</button>
+                </div>
+                <div id="disease-result-box" style="color:var(--slate-600);font-size:0.92rem;">
+                  <p data-en="Upload or capture a clear close-up photo of the affected leaf, then click 'Analyze Leaf Photo'." data-ta="பாதிக்கப்பட்ட இலையின் தெளிவான புகைப்படத்தைத் தேர்ந்தெடுத்து 'இலையை ஆய்வு செய்க' என்பதை அழுத்தவும்."></p>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top:36px;">
+              <h2 class="section-title" style="margin-bottom:14px;" data-en="Verified Theni Crop Disease Reference Library" data-ta="தேனி மாவட்ட பயிர் நோய் வழிகாட்டி நூலகம்">Verified Theni Crop Disease Reference Library</h2>
+              <div id="disease-library-grid" class="grid grid-3"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="site-footer"></footer>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/disease-detection.js"></script>
+</body>
+</html>

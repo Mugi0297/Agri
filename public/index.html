@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THENI UZHAVU – AI Smart Agriculture</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside id="app-sidebar"></aside>
+    <div class="app-content-area">
+      <header id="site-topbar"></header>
+
+      <main>
+        <!-- Hero -->
+        <section class="hero">
+          <img src="images/hero-theni-valley.jpg" alt="Lush green banana and grape farms in Theni District with Western Ghats" class="hero-bg" />
+          <div class="hero-overlay"></div>
+          <div class="container hero-content">
+            <div>
+              <div class="hero-brand-line" data-i18n="hero_brand">THENI UZHAVU • AI SMART AGRICULTURE</div>
+              <h1 data-i18n="hero_title">THENI UZHAVU</h1>
+              <div class="hero-tagline" data-i18n="hero_tagline">Smart Farming. Smarter Theni.</div>
+              <p data-i18n="hero_desc">An intelligent farming platform helping Theni District farmers with crop recommendations, disease assistance, weather updates and agricultural guidance.</p>
+              <div class="hero-actions">
+                <a href="#solutions-section" class="btn btn-gold" data-i18n="hero_cta_explore">Explore Farming Solutions</a>
+                <a href="login.html" class="btn btn-primary" data-i18n="hero_cta_login">Farmer Login</a>
+              </div>
+            </div>
+
+            <div class="hero-glass-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                <strong data-en="Today in Theni District" data-ta="தேனி மாவட்ட இன்றைய நிலை">Today in Theni District</strong>
+                <span class="badge badge-green" id="home-weather-badge">...</span>
+              </div>
+              <div id="home-weather-box" style="font-size:0.92rem;line-height:1.6;">
+                <span data-i18n="common_loading">Loading...</span>
+              </div>
+              <hr style="border:none;border-top:1px solid rgba(255,255,255,0.2);margin:14px 0;" />
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:0.84rem;">
+                <span data-en="10 Theni Taluks • 35+ Crops" data-ta="10 தேனி பகுதிகள் • 35+ பயிர்கள்">10 Theni Taluks • 35+ Crops</span>
+                <a href="weather.html" style="text-decoration:underline;font-weight:700;" data-en="Open Weather →" data-ta="வானிலை பார்க்க →">Open Weather →</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Featured AI Services -->
+        <section class="section" id="solutions-section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <span class="section-kicker" data-en="Simple Digital Tools" data-ta="எளிய டிஜிட்டல் கருவிகள்">Simple Digital Tools</span>
+                <h2 class="section-title" data-en="Featured AI Farming Services" data-ta="முக்கிய AI வேளாண் சேவைகள்">Featured AI Farming Services</h2>
+              </div>
+              <a href="farmer-dashboard.html" class="btn btn-outline btn-sm" data-en="Open Farmer Dashboard →" data-ta="விவசாயி முகப்பு →">Open Farmer Dashboard →</a>
+            </div>
+            <div class="grid grid-4" id="home-featured-services"></div>
+          </div>
+        </section>
+
+        <!-- Major Crops in Theni Preview -->
+        <section class="section" style="background:var(--white);border-top:1px solid var(--slate-200);border-bottom:1px solid var(--slate-200);">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <span class="section-kicker" data-en="Theni District Showcase" data-ta="தேனி மாவட்ட சிறப்பு">Theni District Showcase</span>
+                <h2 class="section-title" data-en="Major Crops in Theni District" data-ta="தேனி மாவட்டத்தின் முக்கிய பயிர்கள்">Major Crops in Theni District</h2>
+              </div>
+              <a href="major-crops.html" class="btn btn-primary btn-sm" data-en="View All 35 Crops →" data-ta="அனைத்து 35 பயிர்களையும் பார்க்க →">View All 35 Crops →</a>
+            </div>
+
+            <div class="grid grid-4">
+              <a href="major-crops.html" class="card card-hover">
+                <img src="images/banana-plantation.jpg" alt="Banana Plantation in Cumbum Valley" class="card-img-top" />
+                <span class="badge badge-green" style="margin-bottom:6px;" data-en="Cumbum • Theni" data-ta="கம்பம் • தேனி">Cumbum • Theni</span>
+                <h3 style="font-size:1rem;margin-bottom:4px;" data-en="Banana Cultivation" data-ta="வாழை சாகுபடி">Banana Cultivation</h3>
+                <p style="font-size:0.84rem;color:var(--slate-600);" data-en="Grand Naine, Poovan & Red Banana grown across irrigated canal belts." data-ta="முல்லைப்பெரியாறு பாசனப் பகுதிகளில் அதிகம் விளையும் வாழை ரகங்கள்."></p>
+              </a>
+
+              <a href="major-crops.html" class="card card-hover">
+                <img src="images/grapes-cumbum.jpg" alt="Cumbum Panneer Grapes Vineyard" class="card-img-top" />
+                <span class="badge badge-green" style="margin-bottom:6px;" data-en="Cumbum • Chinnamanur" data-ta="கம்பம் • சின்னமனூர்">Cumbum • Chinnamanur</span>
+                <h3 style="font-size:1rem;margin-bottom:4px;" data-en="Panneer Grapes (GI)" data-ta="கம்பம் பன்னீர் திராட்சை">Panneer Grapes (GI)</h3>
+                <p style="font-size:0.84rem;color:var(--slate-600);" data-en="Unique year-round grape belt famous across India for sweet Muscat grapes." data-ta="ஆண்டுக்கு இரு முறை அறுவடை தரும் புகழ்பெற்ற கம்பம் திராட்சை."></p>
+              </a>
+
+              <a href="major-crops.html" class="card card-hover">
+                <img src="images/bodi-cardamom-hills.jpg" alt="Bodinayakanur Cardamom Hills" class="card-img-top" />
+                <span class="badge badge-green" style="margin-bottom:6px;" data-en="Bodinayakanur • Megamalai" data-ta="போடி • மேகமலை">Bodinayakanur • Megamalai</span>
+                <h3 style="font-size:1rem;margin-bottom:4px;" data-en="Cardamom & Spices" data-ta="ஏலக்காய் & நறுமணப் பயிர்கள்">Cardamom & Spices</h3>
+                <p style="font-size:0.84rem;color:var(--slate-600);" data-en="Western Ghats hill estates producing premium Cardamom, Pepper & Coffee." data-ta="போடி மெட்டு மற்றும் மேகமலை மலைத்தோட்ட ஏலக்காய், மிளகு, காபி."></p>
+              </a>
+
+              <a href="major-crops.html" class="card card-hover">
+                <img src="images/periyakulam-orchards.jpg" alt="Periyakulam Mango Orchards and Paddy" class="card-img-top" />
+                <span class="badge badge-green" style="margin-bottom:6px;" data-en="Periyakulam • Andipatti" data-ta="பெரியகுளம் • ஆண்டிபட்டி">Periyakulam • Andipatti</span>
+                <h3 style="font-size:1rem;margin-bottom:4px;" data-en="Mango & Dryland Crops" data-ta="மாம்பழம் & மானாவாரி பயிர்கள்">Mango & Dryland Crops</h3>
+                <p style="font-size:0.84rem;color:var(--slate-600);" data-en="Renowned Mango orchards in Periyakulam; Cotton, Maize & Groundnut in Andipatti." data-ta="பெரியகுளம் மாந்தோப்புகள் மற்றும் ஆண்டிபட்டி பருத்தி, மக்காச்சோளம், நிலக்கடலை."></p>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Why Choose Theni Uzhavu -->
+        <section class="section">
+          <div class="container grid grid-2" style="align-items:center;">
+            <div class="card" style="padding:12px;">
+              <img src="images/farmers-working.jpg" alt="Theni District farmers inspecting green crops in sunlit valley" style="width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;" />
+            </div>
+            <div>
+              <span class="section-kicker" data-en="Built For Every Farmer" data-ta="ஒவ்வொரு விவசாயிக்குமான தளம்">Built For Every Farmer</span>
+              <h2 class="section-title" style="margin-bottom:14px;" data-en="Why Choose Theni Uzhavu?" data-ta="தேனி உழவை ஏன் தேர்வு செய்ய வேண்டும்?">Why Choose Theni Uzhavu?</h2>
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div class="card" style="padding:14px 16px;">
+                  <strong data-en="📍 100% Exclusive to Theni District" data-ta="📍 முழுமையாக தேனி மாவட்டத்திற்கானது"></strong>
+                  <p style="font-size:0.86rem;color:var(--slate-600);margin-top:3px;" data-en="Every crop, soil type, market yard, and government subsidy is tailored to Theni's 10 local blocks." data-ta="ஒவ்வொரு பயிர், மண் வகை, சந்தை மற்றும் அரசு மானியமும் தேனி மாவட்டத்திற்கு ஏற்றவாறு அமைக்கப்பட்டுள்ளது."></p>
+                </div>
+                <div class="card" style="padding:14px 16px;">
+                  <strong data-en="🌐 Instant Tamil & English Switching" data-ta="🌐 உடனடி தமிழ் & ஆங்கில மொழி மாற்றம்"></strong>
+                  <p style="font-size:0.86rem;color:var(--slate-600);margin-top:3px;" data-en="Switch between clear Tamil and simple English anytime without reloading the page." data-ta="பக்கம் மீண்டும் ஏற்றப்படாமல் எந்த நேரத்திலும் தெளிவான தமிழ் அல்லது எளிய ஆங்கிலத்திற்கு மாற்றலாம்."></p>
+                </div>
+                <div class="card" style="padding:14px 16px;">
+                  <strong data-en="✅ Honest, Transparent Data" data-ta="✅ வெளிப்படையான உண்மையான தகவல்கள்"></strong>
+                  <p style="font-size:0.86rem;color:var(--slate-600);margin-top:3px;" data-en="Live weather and AI tools clearly indicate live vs demo reference status — never fake predictions." data-ta="நேரடி வானிலை மற்றும் AI சேவைகளின் உண்மை நிலை தெளிவாகக் காட்டப்படும்; போலியான கணிப்புகள் இல்லை."></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Farmer Assistance & Announcements -->
+        <section class="section" style="padding-top:0;">
+          <div class="container grid grid-2">
+            <div class="card" style="background:linear-gradient(135deg, var(--green-950), var(--green-800));color:var(--white);display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+              <div>
+                <span class="badge badge-amber" style="margin-bottom:10px;" data-en="Direct Agricultural Support" data-ta="நேரடி வேளாண் உதவி">Direct Agricultural Support</span>
+                <h3 style="font-size:1.35rem;margin-bottom:8px;" data-en="Need Help from a Theni Agricultural Officer?" data-ta="தேனி வேளாண் அலுவலரின் உதவி தேவையா?">Need Help from a Theni Agricultural Officer?</h3>
+                <p style="font-size:0.9rem;color:rgba(255,255,255,0.88);" data-en="Send your field problem, pest photo description, or drip subsidy question directly to your block Agricultural Officer and track responses." data-ta="உங்கள் வயல் பிரச்சனை, பூச்சி தாக்குதல் அல்லது சொட்டு நீர் மானிய சந்தேகத்தை வட்டார வேளாண் அலுவலருக்கு நேரடியாக அனுப்புங்கள்."></p>
+              </div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <a href="farmer-assistance.html" class="btn btn-gold" data-en="Request Farmer Assistance" data-ta="விவசாயி உதவி கோருக">Request Farmer Assistance</a>
+                <a href="schemes.html" class="btn btn-outline" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.4);" data-en="View Govt. Schemes" data-ta="அரசு திட்டங்களைப் பார்க்க">View Govt. Schemes</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                <h3 data-i18n="notif_title">Theni Advisories & Farming Tips</h3>
+                <span class="badge badge-green" id="home-status-summary">...</span>
+              </div>
+              <div id="home-notifications-list" style="display:flex;flex-direction:column;gap:10px;"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="site-footer"></footer>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agricultural Officer – THENI UZHAVU</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside id="app-sidebar"></aside>
+    <div class="app-content-area">
+      <header id="site-topbar"></header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+            <div>
+              <h1 data-en="Agricultural Officer Extension Portal" data-ta="வேளாண் அலுவலர் விரிவாக்க முகப்பு">Agricultural Officer Extension Portal</h1>
+              <p data-en="Review farmer assistance requests across Theni District blocks, send remedies, and broadcast advisories." data-ta="தேனி மாவட்ட விவசாயிகளின் கோரிக்கைகளுக்கு தீர்வு அளித்து, வட்டார ஆலோசனைகளை வெளியிடுங்கள்."></p>
+            </div>
+            <div id="officer-role-badge"></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div id="officer-guide"></div>
+
+            <div class="grid grid-4" style="margin-bottom:24px;">
+              <div class="stat-card">
+                <div class="stat-label" data-en="Total Requests" data-ta="மொத்த கோரிக்கைகள்">Total Requests</div>
+                <div class="stat-value" id="off-stat-total">0</div>
+              </div>
+              <div class="stat-card" style="border-left-color:var(--gold-500);">
+                <div class="stat-label" data-en="Pending Action" data-ta="நிலுவையில் உள்ளவை">Pending Action</div>
+                <div class="stat-value" id="off-stat-pending">0</div>
+              </div>
+              <div class="stat-card" style="border-left-color:var(--blue-600);">
+                <div class="stat-label" data-en="In Field Review" data-ta="கள ஆய்வில்">In Field Review</div>
+                <div class="stat-value" id="off-stat-review">0</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-label" data-en="Resolved" data-ta="தீர்க்கப்பட்டவை">Resolved</div>
+                <div class="stat-value" id="off-stat-resolved">0</div>
+              </div>
+            </div>
+
+            <div class="grid grid-2" style="align-items:start;">
+              <div class="card">
+                <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
+                  <h3 data-en="Farmer Assistance Queue" data-ta="விவசாயி உதவி கோரிக்கைகள்">Farmer Assistance Queue</h3>
+                  <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                    <select id="off-filter-locality" class="form-control" style="width:auto;padding:6px 10px;font-size:0.84rem;"></select>
+                    <select id="off-filter-status" class="form-control" style="width:auto;padding:6px 10px;font-size:0.84rem;">
+                      <option value="all" data-en="All Status" data-ta="அனைத்து நிலை">All Status</option>
+                      <option value="pending" data-en="Pending" data-ta="நிலுவையில்">Pending</option>
+                      <option value="in_review" data-en="In Review" data-ta="ஆய்வில்">In Review</option>
+                      <option value="resolved" data-en="Resolved" data-ta="தீர்க்கப்பட்டது">Resolved</option>
+                    </select>
+                  </div>
+                </div>
+                <div id="officer-requests-container" style="display:flex;flex-direction:column;gap:14px;"></div>
+              </div>
+
+              <div class="card">
+                <h3 style="margin-bottom:14px;" data-en="Publish Field Advisory / Tip" data-ta="வயல் ஆலோசனை / குறிப்பு வெளியிடுக">Publish Field Advisory / Tip</h3>
+                <form id="officer-advisory-form">
+                  <div class="grid grid-2">
+                    <div class="form-group">
+                      <label class="form-label" for="adv-type" data-en="Type" data-ta="வகை">Type</label>
+                      <select id="adv-type" class="form-control">
+                        <option value="advisory" data-en="Pest / Disease Advisory" data-ta="பூச்சி / நோய் ஆலோசனை">Pest / Disease Advisory</option>
+                        <option value="tip" data-en="Seasonal Farming Tip" data-ta="பருவகால விவசாய குறிப்பு">Seasonal Farming Tip</option>
+                        <option value="alert" data-en="Weather / Irrigation Alert" data-ta="வானிலை / பாசன எச்சரிக்கை">Weather / Irrigation Alert</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="adv-locality" data-en="Target Theni Locality" data-ta="தேனி பகுதி">Target Theni Locality</label>
+                      <input type="text" id="adv-locality" class="form-control" value="Cumbum & Uthamapalayam" required />
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="adv-title-en" data-en="Title (English) *" data-ta="தலைப்பு (ஆங்கிலம்) *">Title (English) *</label>
+                    <input type="text" id="adv-title-en" class="form-control" required data-placeholder-en="e.g. Irrigation schedule for Vaigai release" data-placeholder-ta="ஆங்கில தலைப்பை உள்ளிடவும்" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="adv-title-ta" data-en="Title (Tamil)" data-ta="தலைப்பு (தமிழ்)">Title (Tamil)</label>
+                    <input type="text" id="adv-title-ta" class="form-control" data-placeholder-en="Optional Tamil title" data-placeholder-ta="தமிழ் தலைப்பு" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="adv-msg-en" data-en="Advisory Details (English) *" data-ta="விவரம் (ஆங்கிலம்) *">Advisory Details (English) *</label>
+                    <textarea id="adv-msg-en" class="form-control" rows="3" required data-placeholder-en="Practical advice for Theni farmers..." data-placeholder-ta="விவசாயிகளுக்கான ஆலோசனை..."></textarea>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="adv-msg-ta" data-en="Advisory Details (Tamil)" data-ta="விவரம் (தமிழ்)">Advisory Details (Tamil)</label>
+                    <textarea id="adv-msg-ta" class="form-control" rows="2" data-placeholder-en="Optional Tamil description" data-placeholder-ta="தமிழ் விளக்கம்"></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary" data-en="Broadcast to Farmers" data-ta="விவசாயிகளுக்கு வெளியிடுக">Broadcast to Farmers</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="site-footer"></footer>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/officer-dashboard.js"></script>
+</body>
+</html>

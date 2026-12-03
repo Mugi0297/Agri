@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Crop Recommendation – THENI UZHAVU</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside id="app-sidebar"></aside>
+    <div class="app-content-area">
+      <header id="site-topbar"></header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container">
+            <h1 data-en="AI Crop Recommendation – Theni District" data-ta="AI பயிர் பரிந்துரை – தேனி மாவட்டம்">AI Crop Recommendation – Theni District</h1>
+            <p data-en="Get simple, personalized crop suggestions matched to your Theni taluk, soil, season, and water availability." data-ta="உங்கள் தேனி பகுதி, மண், பருவம் மற்றும் நீர் வசதிக்கு ஏற்ற எளிய பயிர் பரிந்துரைகளைப் பெறுங்கள்."></p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div id="crop-rec-guide"></div>
+
+            <div class="grid grid-2" style="grid-template-columns:0.9fr 1.5fr;align-items:start;">
+              <div class="card">
+                <h3 style="margin-bottom:14px;" data-en="Step-by-Step Farm Input" data-ta="படிப்படியான நில விவரம்">Step-by-Step Farm Input</h3>
+                <form id="crop-rec-form">
+                  <div class="form-group">
+                    <label class="form-label" for="rec-locality" data-i18n="common_locality">Theni Locality</label>
+                    <select id="rec-locality" class="form-control" required></select>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="rec-soil" data-i18n="common_soil">Soil Type</label>
+                    <select id="rec-soil" class="form-control" required>
+                      <option value="red_loam" data-en="Red Loamy Soil" data-ta="செம்மண்">Red Loamy Soil</option>
+                      <option value="alluvial" data-en="Alluvial / Riverine Soil" data-ta="வண்டல் மண்">Alluvial / Riverine Soil</option>
+                      <option value="black_cotton" data-en="Black Cotton Soil" data-ta="கரிசல் மண்">Black Cotton Soil</option>
+                      <option value="forest_laterite" data-en="Hill / Forest Laterite" data-ta="மலை / செம்புரை மண்">Hill / Forest Laterite</option>
+                      <option value="sandy_loam" data-en="Sandy Loam Soil" data-ta="மணல் கலந்த செம்மண்">Sandy Loam Soil</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="rec-season" data-i18n="common_season">Cropping Season</label>
+                    <select id="rec-season" class="form-control" required>
+                      <option value="kuruvai" data-en="Kuruvai / Kharif (June – Sept)" data-ta="குறுவை (ஜூன் – செப்டம்பர்)">Kuruvai / Kharif (June – Sept)</option>
+                      <option value="samba" data-en="Samba / Rabi (Oct – Jan)" data-ta="சம்பா (அக்டோபர் – ஜனவரி)">Samba / Rabi (Oct – Jan)</option>
+                      <option value="summer" data-en="Navarai / Summer (Feb – May)" data-ta="நவரை / கோடை (பிப்ரவரி – மே)">Navarai / Summer (Feb – May)</option>
+                      <option value="perennial" data-en="Perennial / Orchard" data-ta="பல்லாண்டுப் பயிர் / தோட்டம்">Perennial / Orchard</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="rec-water" data-i18n="common_water">Water Availability</label>
+                    <select id="rec-water" class="form-control" required>
+                      <option value="high" data-en="High (Canal / Mullaperiyar / Borewell)" data-ta="அதிகம் (கால்வாய் / முல்லைப்பெரியாறு / கிணறு)">High (Canal / Mullaperiyar / Borewell)</option>
+                      <option value="medium" data-en="Medium (Drip Irrigation / Well)" data-ta="மிதமானது (சொட்டு நீர் / கிணறு)">Medium (Drip Irrigation / Well)</option>
+                      <option value="low" data-en="Low / Rainfed (Dryland / Farm Pond)" data-ta="குறைவு / மானாவாரி (மழை / குட்டை)">Low / Rainfed (Dryland / Farm Pond)</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="rec-category" data-en="Preferred Crop Category" data-ta="விரும்பும் பயிர் வகை">Preferred Crop Category</label>
+                    <select id="rec-category" class="form-control">
+                      <option value="all" data-en="All Crop Categories" data-ta="அனைத்துப் பயிர் வகைகளும்">All Crop Categories</option>
+                      <option value="fruits" data-en="Fruits (Banana, Grapes, Mango...)" data-ta="பழங்கள் (வாழை, திராட்சை, மா...)">Fruits (Banana, Grapes, Mango...)</option>
+                      <option value="plantation" data-en="Plantation & Spices (Coconut, Cardamom...)" data-ta="தோட்ட & நறுமணப் பயிர்கள் (தென்னை, ஏலக்காய்...)">Plantation & Spices</option>
+                      <option value="food" data-en="Food Crops (Paddy, Maize, Pulses...)" data-ta="உணவுப் பயிர்கள் (நெல், மக்காச்சோளம், பயறு...)">Food Crops</option>
+                      <option value="vegetables" data-en="Vegetables (Tomato, Onion, Gourds...)" data-ta="காய்கறிகள் (தக்காளி, வெங்காயம்...)">Vegetables</option>
+                      <option value="other" data-en="Other Commercial (Cotton, Groundnut...)" data-ta="பிற வணிகப் பயிர்கள் (பருத்தி, நிலக்கடலை...)">Other Commercial</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="rec-acres" data-en="Area (Acres)" data-ta="பரப்பளவு (ஏக்கர்)">Area (Acres)</label>
+                    <input type="number" id="rec-acres" class="form-control" value="2" min="0.5" max="200" step="0.5" />
+                  </div>
+                  <button type="submit" class="btn btn-primary" style="width:100%;" data-en="Get Crop Recommendations" data-ta="பரிந்துரைகளைப் பெறுக">Get Crop Recommendations</button>
+                </form>
+              </div>
+
+              <div>
+                <div id="rec-results-header" style="margin-bottom:14px;"></div>
+                <div id="rec-results-grid" class="grid grid-2"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="site-footer"></footer>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/crop-recommendation.js"></script>
+</body>
+</html>

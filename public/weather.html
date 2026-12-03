@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Information – THENI UZHAVU</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside id="app-sidebar"></aside>
+    <div class="app-content-area">
+      <header id="site-topbar"></header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container">
+            <h1 data-en="Theni District Weather & Spray Advisory" data-ta="தேனி மாவட்ட வானிலை & பயிர் பாதுகாப்பு ஆலோசனை">Theni District Weather & Spray Advisory</h1>
+            <p data-en="Check sunny, rainy, cloudy, and wind conditions across all 10 verified localities in Theni District." data-ta="தேனி மாவட்டத்தின் 10 பகுதிகளுக்கான வெயில், மழை, மேகமூட்டம் மற்றும் காற்று விவரங்களை அறியுங்கள்."></p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div id="weather-guide"></div>
+            <div class="pill-group" id="weather-locality-pills"></div>
+            <div id="weather-status-alert" style="margin-bottom:20px;"></div>
+
+            <div class="grid grid-2" style="margin-bottom:24px;" id="weather-main-grid"></div>
+
+            <div class="card">
+              <h3 style="margin-bottom:14px;" data-en="7-Day Forecast" data-ta="7 நாள் வானிலை முன்னறிவிப்பு">7-Day Forecast</h3>
+              <div id="weather-forecast-grid" class="grid grid-4"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="site-footer"></footer>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/weather.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+{
+  "soil_types": [
+    {
+      "id": "red_loam",
+      "image": "images/red-soil-field.jpg",
+      "name_en": "Red Loamy Soil (Chemmann)",
+      "name_ta": "செம்மண் (Red Loamy)",
+      "prevalence_en": "Periyakulam, Theni, Andipatti foothills, Bodinayakanur plains",
+      "prevalence_ta": "பெரியகுளம், தேனி, ஆண்டிபட்டி அடிவாரம், போடி சமவெளி",
+      "ph_range": "6.2 - 7.4",
+      "characteristics_en": "Well-drained, rich in iron oxides, moderate organic carbon, responsive to drip fertigation.",
+      "characteristics_ta": "நல்ல வடிகால் வசதி கொண்டது; இரும்புச்சத்து நிறைந்தது; சொட்டு நீர்ப்பாசன உரமிடுதலுக்கு சிறந்தது.",
+      "nutrient_guidance_en": "Apply Farmyard Manure (5 tonnes/acre) or enriched vermicompost before planting; supplement Boron & Zinc for mango and vegetables.",
+      "nutrient_guidance_ta": "நடவுக்கு முன் ஏக்கருக்கு 5 டன் தொழுஉரம் அல்லது மண்புழு உரம் இடவும்; மா மற்றும் காய்கறிகளுக்கு போரான் & துத்தநாகம் இடவும்.",
+      "recommended_crops_en": ["Mango", "Tomato", "Banana", "Groundnut", "Jasmine", "Grapes"],
+      "recommended_crops_ta": ["மாம்பழம்", "தக்காளி", "வாழை", "நிலக்கடலை", "மல்லிகை", "திராட்சை"]
+    },
+    {
+      "id": "alluvial",
+      "image": "images/hero-theni-valley.jpg",
+      "name_en": "Alluvial / Riverine Soil (Vandal Mann)",
+      "name_ta": "வண்டல் மண் (Alluvial)",
+      "prevalence_en": "Cumbum, Uthamapalayam, Chinnamanur, Veerapandi (Mullaperiyar & Vaigai basin)",
+      "prevalence_ta": "கம்பம், உத்தமபாளையம், சின்னமனூர், வீரபாண்டி (முல்லைப்பெரியாறு & வைகை படுகை)",
+      "ph_range": "6.5 - 7.8",
+      "characteristics_en": "Deep fertile river-deposited loam with high moisture retention and balanced mineral profile.",
+      "characteristics_ta": "அதிக நீர்ப்பிடிப்புத் திறன் மற்றும் சத்துக்கள் நிறைந்த ஆற்றுப் படுகை வளமான மண்.",
+      "nutrient_guidance_en": "Use split nitrogen doses (Urea/Neem-coated urea) to prevent leaching in canal-irrigated fields; incorporate green manure (Daincha/Sunhemp) before Paddy.",
+      "nutrient_guidance_ta": "கால்வாய் பாசன நிலங்களில் தழைச்சத்தை பிரித்து இடவும்; நெல் நடவுக்கு முன் தக்கைப்பூண்டு பசுந்தாள் உரம் இட்டு மடக்கி உழவும்.",
+      "recommended_crops_en": ["Paddy", "Banana", "Grapes", "Sugarcane", "Coconut"],
+      "recommended_crops_ta": ["நெல்", "வாழை", "திராட்சை", "கரும்பு", "தென்னை"]
+    },
+    {
+      "id": "black_cotton",
+      "image": "images/black-cotton-soil.jpg",
+      "name_en": "Black Cotton Soil (Karisal Mann)",
+      "name_ta": "கரிசல் மண் (Black Cotton)",
+      "prevalence_en": "Andipatti, Kadamalaikundu, parts of Uthamapalayam plains",
+      "prevalence_ta": "ஆண்டிபட்டி, கடமலைக்குண்டு, உத்தமபாளையம் சமவெளிப் பகுதிகள்",
+      "ph_range": "7.2 - 8.4",
+      "characteristics_en": "Clay-rich montmorillonite soil with high water holding capacity; cracks when dry and swells when wet.",
+      "characteristics_ta": "களிமண் தன்மை மற்றும் அதிக ஈரப்பதம் தக்கவைக்கும் திறன் கொண்டது; வறட்சியில் வெடிக்கும் தன்மை உடையது.",
+      "nutrient_guidance_en": "Avoid water stagnation; apply Gypsum if sodic pH > 8.2. Supplement Phosphorus (SSP/DAP) and Zinc Sulphate (10 kg/acre).",
+      "nutrient_guidance_ta": "நீர் தேங்காமல் வடிகால் அமைக்கவும்; pH 8.2க்கு மேல் இருந்தால் ஜிப்சம் இடவும். மணிச்சத்து மற்றும் துத்தநாக சல்பேட் (10 கிலோ/ஏக்கர்) அவசியம்.",
+      "recommended_crops_en": ["Cotton", "Maize", "Pulses", "Small Onion", "Paddy"],
+      "recommended_crops_ta": ["பருத்தி", "மக்காச்சோளம்", "பயறு வகைகள்", "சின்ன வெங்காயம்", "நெல்"]
+    },
+    {
+      "id": "forest_laterite",
+      "image": "images/bodi-cardamom-hills.jpg",
+      "name_en": "Hill / Forest Laterite Loam (Malai Mann)",
+      "name_ta": "மலை / செம்புரை மண் (Forest Laterite)",
+      "prevalence_en": "Bodinayakanur Hills (Bodi Mettu, Kurangani), Megamalai / Highwavys",
+      "prevalence_ta": "போடி மலைப்பகுதி (போடி மெட்டு, குரங்கணி), மேகமலை / ஹைவேவிஸ்",
+      "ph_range": "5.2 - 6.3",
+      "characteristics_en": "Slightly acidic, high organic humus from leaf litter, cool high-elevation drainage.",
+      "characteristics_ta": "சற்று அமிலத்தன்மை கொண்டது; மலை இலை மக்கு சத்துக்கள் நிறைந்த குளிர் மண்டல மண்.",
+      "nutrient_guidance_en": "Apply Agricultural Lime or Dolomite (200-400 kg/acre) if pH < 5.5 before monsoon; enrich with Neem Cake & Trichoderma viride against rhizome rot.",
+      "nutrient_guidance_ta": "மண் pH 5.5க்கு குறைவாக இருந்தால் மழைக்கு முன் சுண்ணாம்பு / டோலமைட் இடவும்; அழுகல் நோயைத் தடுக்க வேப்பம் பிண்ணாக்கு & டிரைக்கோடெர்மா பயன்படுத்தவும்.",
+      "recommended_crops_en": ["Cardamom", "Coffee", "Black Pepper", "Tea"],
+      "recommended_crops_ta": ["ஏலக்காய்", "காபி", "கருமிளகு", "தேயிலை"]
+    },
+    {
+      "id": "sandy_loam",
+      "image": "images/groundnut-cotton.jpg",
+      "name_en": "Sandy Loam (Manal Kalanda Mann)",
+      "name_ta": "மணல் கலந்த செம்மண் (Sandy Loam)",
+      "prevalence_en": "Myladumparai, Andipatti uplands, Periyakulam outer belts",
+      "prevalence_ta": "மயிலாடும்பாறை, ஆண்டிபட்டி மேட்டு நிலங்கள், பெரியகுளம் புறநகர்",
+      "ph_range": "6.0 - 7.2",
+      "characteristics_en": "Light textured, rapid infiltration, lower nutrient retention; warms quickly and suits root/pod crops.",
+      "characteristics_ta": "இலகுவான அமைப்பு, விரைவான நீர் வடிதல்; வேர் மற்றும் காய் பிடிப்புப் பயிர்களுக்கு ஏற்றது.",
+      "nutrient_guidance_en": "Combine compost/coir pith compost to improve water retention; apply fertilizers in 3-4 small splits via drip or mulched rows.",
+      "nutrient_guidance_ta": "நீர்ப்பிடிப்பை அதிகரிக்க தென்னை நார் கழிவு உரம் (Coir Pith Compost) சேர்க்கவும்; உரத்தை 3-4 தவணைகளாகப் பிரித்து இடவும்.",
+      "recommended_crops_en": ["Groundnut", "Mango", "Small Onion", "Maize", "Coconut", "Jasmine"],
+      "recommended_crops_ta": ["நிலக்கடலை", "மாம்பழம்", "சின்ன வெங்காயம்", "மக்காச்சோளம்", "தென்னை", "மல்லிகை"]
+    }
+  ],
+  "soil_testing_labs": [
+    {
+      "name_en": "District Soil Testing Laboratory, Theni",
+      "name_ta": "மாவட்ட மண் பரிசோதனை நிலையம், தேனி",
+      "address_en": "Department of Agriculture Campus, Madurai Road, Theni - 625531",
+      "address_ta": "வேளாண்மைத் துறை வளாகம், மதுரை சாலை, தேனி - 625531",
+      "services_en": "Macro/Micro nutrient testing (N, P, K, pH, EC, Zn, B) & Soil Health Card issuance",
+      "services_ta": "தழை, மணி, சாம்பல் சத்து, pH, EC, நுண்ணூட்டச் சத்து பரிசோதனை & மண் வள அட்டை"
+    },
+    {
+      "name_en": "Horticultural College & Research Institute (TNAU) Lab, Periyakulam",
+      "name_ta": "தோட்டக்கலை கல்லூரி மற்றும் ஆராய்ச்சி நிலைய ஆய்வகம் (TNAU), பெரியகுளம்",
+      "address_en": "HC&RI Campus, Periyakulam East, Theni District - 625604",
+      "address_ta": "தோட்டக்கலை கல்லூரி வளாகம், பெரியகுளம் கிழக்கு, தேனி மாவட்டம் - 625604",
+      "services_en": "Orchard soil & irrigation water quality analysis, leaf tissue testing for Mango, Banana & Grapes",
+      "services_ta": "பழத்தோட்ட மண் & பாசன நீர் தரப் பரிசோதனை, மா, வாழை, திராட்சை இலைச் சத்து ஆய்வு"
+    }
+  ],
+  "organic_amendments": [
+    {
+      "name_en": "Panchagavya (3% Foliar Spray)",
+      "name_ta": "பஞ்சகவ்யா (3% இலை வழித் தெளிப்பு)",
+      "benefit_en": "Boosts flowering, fruit set, and beneficial phyllosphere microbes in Banana, Mango, Grapes & Vegetables.",
+      "benefit_ta": "வாழை, மா, திராட்சை மற்றும் காய்கறிகளில் பூப்பிடிப்பு மற்றும் மகசூலை அதிகரிக்கும்."
+    },
+    {
+      "name_en": "Enriched Farmyard Manure + Biofertilizers",
+      "name_ta": "செறிவூட்டப்பட்ட தொழுஉரம் + உயிர் உரங்கள்",
+      "benefit_en": "Mix Azospirillum, Phosphobacteria & Potash mobilizing bacteria (1 kg each/acre) with 50 kg compost before basal application.",
+      "benefit_ta": "அசோஸ்பைரில்லம், பாஸ்போபாக்டீரியா (தலா 1 கிலோ/ஏக்கர்) உரங்களை 50 கிலோ மக்கிய உரத்துடன் கலந்து இடவும்."
+    },
+    {
+      "name_en": "Green Manure (Sunhemp / Daincha)",
+      "name_ta": "பசுந்தாள் உரம் (சணப்பை / தக்கைப்பூண்டு)",
+      "benefit_en": "Fixes 25-35 kg N/acre naturally in Cumbum/Uthamapalayam paddy soils and improves soil tilth.",
+      "benefit_ta": "கம்பம் / உத்தமபாளையம் நெல் வயல்களில் ஏக்கருக்கு 25-35 கிலோ தழைச்சத்தை இயற்கையாக சேர்க்கும்."
+    }
+  ]
+}

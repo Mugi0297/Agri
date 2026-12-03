@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Major Crops in Theni – THENI UZHAVU</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside id="app-sidebar"></aside>
+    <div class="app-content-area">
+      <header id="site-topbar"></header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container">
+            <h1 data-en="Major Crops in Theni District" data-ta="தேனி மாவட்டத்தின் முக்கிய பயிர்கள்">Major Crops in Theni District</h1>
+            <p data-en="Explore 35 regionally suited Fruits, Plantation, Food, Vegetable, and Commercial crops organized by verified Theni taluks." data-ta="தேனி மாவட்ட வட்டாரங்களுக்கு ஏற்ற 35 பழங்கள், தோட்டப் பயிர்கள், உணவுப் பயிர்கள் மற்றும் காய்கறிகள் பற்றிய முழு விவரம்."></p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div id="major-crops-guide"></div>
+
+            <div class="alert alert-info" style="margin-bottom:20px;">
+              <span>ℹ️</span>
+              <div>
+                <strong data-en="Regional Accuracy Note:" data-ta="பகுதித் துல்லியக் குறிப்பு:">Regional Accuracy Note:</strong>
+                <span data-en="Not every crop grows across all parts of Theni. Cool hill crops like Tea, Coffee, Cabbage, and Cardamom are localized to Bodinayakanur Hills and Megamalai, while valley & plain crops vary by Mullaperiyar/Vaigai water access." data-ta="அனைத்துப் பயிர்களும் தேனியின் எல்லா பகுதிகளிலும் வளர்வதில்லை. தேயிலை, காபி, ஏலக்காய் மற்றும் முட்டைக்கோஸ் போடி மலை மற்றும் மேகமலை போன்ற குளிர் பகுதிகளுக்கு மட்டுமே உரியவை."></span>
+              </div>
+            </div>
+
+            <div class="card" style="margin-bottom:22px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
+                <input type="search" id="crops-search-input" class="form-control" style="max-width:360px;" data-placeholder-en="Search in English or தமிழ் (e.g. Banana, வாழை, Cumbum)..." data-placeholder-ta="ஆங்கிலம் அல்லது தமிழில் தேடுங்கள் (எ.கா. வாழை, ஏலக்காய், கம்பம்)..." />
+                <select id="crops-scope-select" class="form-control" style="width:auto;">
+                  <option value="all" data-en="All Cultivation Scopes" data-ta="அனைத்துப் பயிர்களும்">All Cultivation Scopes</option>
+                  <option value="major" data-en="Widely Grown in Theni" data-ta="தேனியில் பரவலாகப் பயிரிடப்படுபவை">Widely Grown in Theni</option>
+                  <option value="localized" data-en="Localized / Hill Pockets" data-ta="குறிப்பிட்ட / மலைப் பகுதிப் பயிர்கள்">Localized / Hill Pockets</option>
+                </select>
+              </div>
+              <div class="pill-group" id="crops-category-pills" style="margin:0;">
+                <button type="button" class="pill-btn active" data-cat="all" data-en="All (35)" data-ta="அனைத்தும் (35)">All (35)</button>
+                <button type="button" class="pill-btn" data-cat="fruits" data-en="Fruits" data-ta="பழங்கள்">Fruits</button>
+                <button type="button" class="pill-btn" data-cat="plantation" data-en="Plantation & Spices" data-ta="தோட்ட & நறுமணப் பயிர்கள்">Plantation & Spices</button>
+                <button type="button" class="pill-btn" data-cat="food" data-en="Food Crops" data-ta="உணவுப் பயிர்கள்">Food Crops</button>
+                <button type="button" class="pill-btn" data-cat="vegetables" data-en="Vegetables" data-ta="காய்கறிகள்">Vegetables</button>
+                <button type="button" class="pill-btn" data-cat="other" data-en="Other Commercial" data-ta="பிற வணிகப் பயிர்கள்">Other Commercial</button>
+              </div>
+            </div>
+
+            <div id="crops-count-bar" style="margin-bottom:14px;font-size:0.88rem;color:var(--slate-600);font-weight:600;"></div>
+            <div id="major-crops-grid" class="grid grid-3"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="site-footer"></footer>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/major-crops.js"></script>
+</body>
+</html>

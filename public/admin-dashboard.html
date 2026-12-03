@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard – THENI UZHAVU</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside id="app-sidebar"></aside>
+    <div class="app-content-area">
+      <header id="site-topbar"></header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+            <div>
+              <h1 data-en="Admin Management Dashboard" data-ta="நிர்வாகி கட்டுப்பாட்டு முகப்பு">Admin Management Dashboard</h1>
+              <p data-en="Manage Theni District schemes, reference market rates, notifications, and registered user records." data-ta="தேனி மாவட்ட அரசு திட்டங்கள், மாதிரி சந்தை விலைகள், அறிவிப்புகள் மற்றும் பயனர் விவரங்களை நிர்வகிக்கவும்."></p>
+            </div>
+            <div id="admin-role-badge"></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div id="admin-guide"></div>
+            <div class="grid grid-4" style="margin-bottom:24px;" id="admin-stats-grid"></div>
+
+            <div class="grid grid-2" style="margin-bottom:24px;align-items:start;">
+              <div class="card">
+                <h3 style="margin-bottom:14px;" data-en="Add New Government Scheme" data-ta="புதிய அரசு திட்டம் சேர்க்க">Add New Government Scheme</h3>
+                <form id="admin-scheme-form">
+                  <div class="grid grid-2">
+                    <div class="form-group">
+                      <label class="form-label" for="sch-cat" data-en="Category" data-ta="பிரிவு">Category</label>
+                      <select id="sch-cat" class="form-control">
+                        <option value="Irrigation" data-en="Irrigation" data-ta="நுண்ணீர் பாசனம்">Irrigation</option>
+                        <option value="Income Support" data-en="Income Support" data-ta="வருமான உதவி">Income Support</option>
+                        <option value="Crop Insurance" data-en="Crop Insurance" data-ta="பயிர் காப்பீடு">Crop Insurance</option>
+                        <option value="Spices & Hill Crops" data-en="Spices & Hill Crops" data-ta="நறுமணப் & மலைப்பயிர்">Spices & Hill Crops</option>
+                        <option value="State Development" data-en="State Development" data-ta="மாநில வளர்ச்சி">State Development</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="sch-office" data-en="Apply Office in Theni" data-ta="விண்ணப்பிக்கும் அலுவலகம்">Apply Office in Theni</label>
+                      <input type="text" id="sch-office" class="form-control" value="Block Agriculture Office, Theni" data-placeholder-en="Block Agriculture Office, Theni" data-placeholder-ta="வட்டார வேளாண்மை அலுவலகம், தேனி" />
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="sch-name-en" data-en="Scheme Title (English) *" data-ta="திட்டப் பெயர் (ஆங்கிலம்) *">Scheme Title (English) *</label>
+                    <input type="text" id="sch-name-en" class="form-control" required data-placeholder-en="e.g. Theni Grape Pandal Subsidy" data-placeholder-ta="திட்டத்தின் ஆங்கிலப் பெயர்" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="sch-name-ta" data-en="Scheme Title (Tamil)" data-ta="திட்டப் பெயர் (தமிழ்)">Scheme Title (Tamil)</label>
+                    <input type="text" id="sch-name-ta" class="form-control" data-placeholder-en="Optional Tamil name" data-placeholder-ta="தமிழ் பெயர்" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="sch-subsidy-en" data-en="Subsidy / Benefit *" data-ta="மானியம் / பலன் *">Subsidy / Benefit *</label>
+                    <input type="text" id="sch-subsidy-en" class="form-control" required data-placeholder-en="e.g. 50% subsidy up to ₹1.5 Lakh/ha" data-placeholder-ta="மானிய விவரம்" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="sch-rel-en" data-en="Theni District Relevance" data-ta="தேனி மாவட்ட பொருத்தம்">Theni District Relevance</label>
+                    <textarea id="sch-rel-en" class="form-control" rows="2" data-placeholder-en="Applicable blocks and crops in Theni..." data-placeholder-ta="பயன்பெறும் தேனி பகுதிகள்..."></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary" data-en="Add Scheme" data-ta="திட்டம் சேர்க்க">Add Scheme</button>
+                </form>
+              </div>
+
+              <div class="card">
+                <h3 style="margin-bottom:14px;" data-en="Manage Notifications & Tips" data-ta="அறிவிப்புகள் & குறிப்புகளை நிர்வகிக்க">Manage Notifications & Tips</h3>
+                <div id="admin-notifications-list" style="display:flex;flex-direction:column;gap:10px;max-height:420px;overflow-y:auto;"></div>
+              </div>
+            </div>
+
+            <div class="card" style="margin-bottom:24px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
+                <h3 data-en="Update Reference Market Rates (Demo Dataset)" data-ta="மாதிரி சந்தை குறிப்பு விலைகள் திருத்தம்">Update Reference Market Rates (Demo Dataset)</h3>
+                <span class="badge badge-amber" data-i18n="badge_demo_ref">DEMO REFERENCE</span>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th data-en="Market" data-ta="சந்தை">Market</th>
+                      <th data-en="Commodity" data-ta="பொருள்">Commodity</th>
+                      <th data-en="Min (₹)" data-ta="குறைந்த (₹)">Min (₹)</th>
+                      <th data-en="Modal (₹)" data-ta="சராசரி (₹)">Modal (₹)</th>
+                      <th data-en="Max (₹)" data-ta="அதிகம் (₹)">Max (₹)</th>
+                      <th data-en="Action" data-ta="செயல்">Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="admin-market-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3 style="margin-bottom:14px;" data-en="Registered Theni Farmers & Staff" data-ta="பதிவு செய்த தேனி விவசாயிகள் & அலுவலர்கள்">Registered Theni Farmers & Staff</h3>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th data-en="Name" data-ta="பெயர்">Name</th>
+                      <th data-en="Role" data-ta="பங்கு">Role</th>
+                      <th data-en="Theni Locality" data-ta="தேனி பகுதி">Theni Locality</th>
+                      <th data-en="Phone" data-ta="கைபேசி">Phone</th>
+                      <th data-en="Type" data-ta="வகை">Type</th>
+                    </tr>
+                  </thead>
+                  <tbody id="admin-users-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="site-footer"></footer>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/admin-dashboard.js"></script>
+</body>
+</html>

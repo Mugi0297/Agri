@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farmer Assistance – THENI UZHAVU</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside id="app-sidebar"></aside>
+    <div class="app-content-area">
+      <header id="site-topbar"></header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container">
+            <h1 data-en="Farmer Assistance & Block Support" data-ta="விவசாயி உதவி & வட்டார ஆதரவு மையம்">Farmer Assistance & Block Support</h1>
+            <p data-en="Submit field issues, pest observations, or subsidy queries to Theni Agricultural Officers and track replies." data-ta="உங்கள் வயல் பிரச்சனைகள், பூச்சி தாக்குதல் அல்லது மானியக் கேள்விகளை தேனி வேளாண் அலுவலர்களுக்கு அனுப்புங்கள்."></p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div id="assist-guide"></div>
+
+            <div class="grid grid-2" style="margin-bottom:28px;align-items:start;">
+              <div class="card">
+                <h3 style="margin-bottom:14px;" data-en="Send Help Request to Officer" data-ta="வேளாண் அலுவலருக்கு கோரிக்கை அனுப்புக">Send Help Request to Officer</h3>
+                <form id="assistance-request-form">
+                  <div class="grid grid-2">
+                    <div class="form-group">
+                      <label class="form-label" for="req-name" data-en="Farmer Name *" data-ta="விவசாயி பெயர் *">Farmer Name *</label>
+                      <input type="text" id="req-name" class="form-control" required data-placeholder-en="Your name" data-placeholder-ta="உங்கள் பெயர்" />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="req-locality" data-i18n="common_locality">Locality</label>
+                      <select id="req-locality" class="form-control" required></select>
+                    </div>
+                  </div>
+                  <div class="grid grid-2">
+                    <div class="form-group">
+                      <label class="form-label" for="req-crop" data-en="Crop Name *" data-ta="பயிர் பெயர் *">Crop Name *</label>
+                      <input type="text" id="req-crop" class="form-control" required data-placeholder-en="e.g. Grapes, Banana, Cardamom" data-placeholder-ta="எ.கா. திராட்சை, வாழை, ஏலக்காய்" />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="req-category" data-en="Category" data-ta="பிரிவு">Category</label>
+                      <select id="req-category" class="form-control">
+                        <option value="Disease & Pest Advisory" data-en="Disease & Pest Advisory" data-ta="பூச்சி & நோய் ஆலோசனை">Disease & Pest Advisory</option>
+                        <option value="Soil & Fertilizer" data-en="Soil & Fertilizer" data-ta="மண் & உர ஆலோசனை">Soil & Fertilizer</option>
+                        <option value="Subsidy & Micro-Irrigation" data-en="Subsidy & Micro-Irrigation" data-ta="மானியம் & சொட்டு நீர்">Subsidy & Micro-Irrigation</option>
+                        <option value="Seed & Crop Planning" data-en="Seed & Crop Planning" data-ta="விதை & பயிர் திட்டமிடல்">Seed & Crop Planning</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="grid grid-2">
+                    <div class="form-group">
+                      <label class="form-label" for="req-priority" data-en="Urgency" data-ta="அவசர நிலை">Urgency</label>
+                      <select id="req-priority" class="form-control">
+                        <option value="normal" data-en="Normal" data-ta="சாதாரணம்">Normal</option>
+                        <option value="high" data-en="Urgent / High" data-ta="அவசரம்">Urgent / High</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="req-subject" data-en="Short Subject *" data-ta="சுருக்கமான தலைப்பு *">Short Subject *</label>
+                      <input type="text" id="req-subject" class="form-control" minlength="4" required data-placeholder-en="e.g. Yellow spots on banana leaves" data-placeholder-ta="எ.கா. வாழை இலையில் மஞ்சள் புள்ளிகள்" />
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="req-desc" data-en="Detailed Observation *" data-ta="விரிவான வயல் தகவல் *">Detailed Observation *</label>
+                    <textarea id="req-desc" class="form-control" rows="3" minlength="8" required data-placeholder-en="Describe symptoms, crop age, or documents ready..." data-placeholder-ta="அறிகுறிகள், பயிர் வயது அல்லது விவரங்களை எழுதுங்கள்..."></textarea>
+                  </div>
+                  <div id="assist-feedback" style="display:none;margin-bottom:12px;"></div>
+                  <button type="submit" class="btn btn-primary" style="width:100%;" data-en="Submit Assistance Request" data-ta="உதவி கோரிக்கையை அனுப்புக">Submit Assistance Request</button>
+                </form>
+              </div>
+
+              <div class="card">
+                <h3 style="margin-bottom:14px;" data-en="My Submitted Requests" data-ta="என் உதவி கோரிக்கைகள்">My Submitted Requests</h3>
+                <div id="assist-requests-list" style="display:flex;flex-direction:column;gap:12px;max-height:480px;overflow-y:auto;"></div>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3 style="margin-bottom:14px;" data-en="Theni District Agriculture Extension Offices" data-ta="தேனி மாவட்ட வேளாண் விரிவாக்க அலுவலகங்கள்">Theni District Agriculture Extension Offices</h3>
+              <div id="theni-offices-grid" class="grid grid-3"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="site-footer"></footer>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/farmer-assistance.js"></script>
+</body>
+</html>

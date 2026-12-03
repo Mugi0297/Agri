@@ -1,0 +1,25 @@
+{
+  "name": "ai-smart-agriculture-theni",
+  "version": "1.0.0",
+  "description": "Bilingual AI Smart Agriculture web platform for Theni District, Tamil Nadu, with MySQL-backed export and import enquiries",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "agriculture",
+    "theni",
+    "tamil-nadu",
+    "smart-farming",
+    "express"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.14.1"
+  }
+}

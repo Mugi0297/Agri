@@ -1,0 +1,401 @@
+{
+  "disclaimer_en": "The linked authorities are official starting points. Product and market notes are general information, not verified current admissibility requirements. Confirm current product- and destination-specific rules with the competent authorities before contracting or shipping. An enquiry is not an export/import order.",
+  "disclaimer_ta": "இணைக்கப்பட்ட அதிகாரப்பூர்வ தளங்கள் தொடக்க வழிகாட்டுதல்கள் மட்டுமே. பொருள் மற்றும் சந்தை குறிப்புகள் பொதுத் தகவல்; தற்போதைய அனுமதி விதிகள் சரிபார்க்கப்பட்டவை அல்ல. ஒப்பந்தம் அல்லது அனுப்புதலுக்கு முன் பொருள் மற்றும் நாட்டுக்கான விதிகளை அதிகாரிகளிடம் உறுதிப்படுத்தவும். விசாரணை என்பது ஆர்டர் அல்ல.",
+  "export_products": [
+    {
+      "id": "exp-banana",
+      "category": "fruits",
+      "category_en": "Fresh Fruits",
+      "category_ta": "பழங்கள்",
+      "image": "images/banana-plantation.jpg",
+      "name_en": "Banana (Grand Naine / Cavendish & Red Banana)",
+      "name_ta": "வாழை (கிராண்ட் நைன் & செவ்வாழை)",
+      "theni_hub_en": "Cumbum, Chinnamanur, Uthamapalayam",
+      "theni_hub_ta": "கம்பம், சின்னமனூர், உத்தமபாளையம்",
+      "target_countries": ["UAE", "Saudi Arabia", "Oman", "Qatar", "Iran"],
+      "export_ready_note_en": "Not automatically export-ready: requires bunch bagging, uniform 13.5 kg ventilated cartons, pre-cooling to 13°C, and GlobalG.A.P. / MRL compliance.",
+      "export_ready_note_ta": "நேரடியாக ஏற்றுமதி செய்ய முடியாது: குலை உறை அணிதல், 13.5 கிலோ பெட்டி பேக்கிங், 13°C குளிர்பதனம் மற்றும் பூச்சிக்கொல்லி எச்ச அளவு (MRL) சான்று அவசியம்.",
+      "authority_en": "APEDA RCMC + DPPQS Phytosanitary Certificate",
+      "authority_ta": "APEDA RCMC + DPPQS தாவர சுகாதார சான்றிதழ்",
+      "packaging_en": "5-ply telescopic corrugated fiberboard boxes (13.5 kg net) with ethylene-absorbent pouches in reefer containers (13–14°C).",
+      "packaging_ta": "13.5 கிலோ காற்றோட்ட அட்டைப் பெட்டிகள்; 13–14°C குளிர்பதனக் கொள்கலன் (Reefer Container)."
+    },
+    {
+      "id": "exp-grapes",
+      "category": "fruits",
+      "category_en": "Fresh Fruits",
+      "category_ta": "பழங்கள்",
+      "image": "images/grapes-cumbum.jpg",
+      "name_en": "Grapes (Cumbum Panneer & Table Varieties)",
+      "name_ta": "திராட்சை (கம்பம் பன்னீர் & மேசை திராட்சை)",
+      "theni_hub_en": "Cumbum, Kamayagoundanpatti, Surulipatti",
+      "theni_hub_ta": "கம்பம், காமயகவுண்டன்பட்டி, சுருளிப்பட்டி",
+      "target_countries": ["UAE", "Singapore", "Malaysia", "Sri Lanka", "EU/UK (Residue-Tested)"],
+      "export_ready_note_en": "Requires strict GrapeNet MRL pesticide residue lab testing, sulfur-pad liners, and rapid 0–2°C cold chain.",
+      "export_ready_note_ta": "GrapeNet பூச்சிக்கொல்லி எச்சப் பரிசோதனை (MRL), SO2 பேட் மற்றும் 0–2°C குளிர்பதன சேமிப்பு அவசியம்.",
+      "authority_en": "APEDA GrapeNet + FSSAI + Phytosanitary",
+      "authority_ta": "APEDA GrapeNet + FSSAI + தாவர சுகாதார சான்றிதழ்",
+      "packaging_en": "5 kg vented punnet cartons with SO2 dual-release pads; air-freight or reefer sea cargo.",
+      "packaging_ta": "5 கிலோ காற்றோட்டப் பெட்டிகளில் SO2 பாதுகாப்பு அட்டையுடன் பேக்கிங்."
+    },
+    {
+      "id": "exp-mango",
+      "category": "fruits",
+      "category_en": "Fresh Fruits",
+      "category_ta": "பழங்கள்",
+      "image": "images/periyakulam-orchards.jpg",
+      "name_en": "Mango (Alphonso, Imam Pasand, Bangalora Pulp/Fresh)",
+      "name_ta": "மாம்பழம் (அல்போன்சா, இமாம் பசந்த், பெங்களூரா)",
+      "theni_hub_en": "Periyakulam, Vadugapatti, Kadamalaikundu",
+      "theni_hub_ta": "பெரியகுளம், வடுகபட்டி, கடமலைக்குண்டு",
+      "target_countries": ["UAE", "UK", "Singapore", "USA (Irradiated)", "Malaysia"],
+      "export_ready_note_en": "Requires Hot Water Treatment (HWT) or Vapor Heat / Irradiation against fruit fly depending on destination country.",
+      "export_ready_note_ta": "பழ ஈ தடுப்புக்காக வெந்நீர் நேர்த்தி (HWT) அல்லது நீராவி/கதிர்வீச்சு சிகிச்சை நாட்டுக்கு ஏற்றவாறு அவசியம்.",
+      "authority_en": "APEDA RCMC + Packhouse Approval + Phytosanitary",
+      "authority_ta": "APEDA RCMC + அங்கீகரிக்கப்பட்ட பேக்ஹவுஸ் + தாவர சுகாதார சான்று",
+      "packaging_en": "3 kg / 4 kg cushioned CFB boxes with foam net sleeves; 12–13°C storage.",
+      "packaging_ta": "3 அல்லது 4 கிலோ நுரை உறையுடன் கூடிய அட்டைப் பெட்டிகள்; 12–13°C சேமிப்பு."
+    },
+    {
+      "id": "exp-cardamom",
+      "category": "spices",
+      "category_en": "Spices & Plantation",
+      "category_ta": "நறுமணப் & தோட்டப் பயிர்கள்",
+      "image": "images/bodi-cardamom-hills.jpg",
+      "name_en": "Small Green Cardamom (8mm+ Bold / Alleppey Green)",
+      "name_ta": "பச்சை ஏலக்காய் (8mm+ / தரம் பிரித்தது)",
+      "theni_hub_en": "Bodinayakanur Spices Auction & Megamalai",
+      "theni_hub_ta": "போடிநாயக்கனூர் ஏலக்காய் ஏல மையம் & மேகமலை",
+      "target_countries": ["Saudi Arabia", "UAE", "Kuwait", "USA", "UK", "Japan"],
+      "export_ready_note_en": "Must maintain moisture <= 10–11%, vibrant natural green colour, zero artificial dyes, and Spices Board quality sampling.",
+      "export_ready_note_ta": "ஈரப்பதம் 10–11%க்குள் இருக்க வேண்டும்; செயற்கை நிறமிகள் இன்றி நறுமணப் பொருட்கள் வாரிய தரப் பரிசோதனை அவசியம்.",
+      "authority_en": "Spices Board CRES + FSSAI + Phytosanitary",
+      "authority_ta": "நறுமணப் பொருட்கள் வாரிய CRES + FSSAI + தாவர சுகாதார சான்று",
+      "packaging_en": "Food-grade high-barrier poly-lined 5 kg / 10 kg / 25 kg cartons away from light & moisture.",
+      "packaging_ta": "ஈரப்பதம் புகாத பாலிதீன் உள்-உறை கொண்ட 5/10/25 கிலோ உணவுத் தரப் பெட்டிகள்."
+    },
+    {
+      "id": "exp-pepper",
+      "category": "spices",
+      "category_en": "Spices & Plantation",
+      "category_ta": "நறுமணப் & தோட்டப் பயிர்கள்",
+      "image": "images/bodi-cardamom-hills.jpg",
+      "name_en": "Black Pepper (Garbled TGSEB / MG-1)",
+      "name_ta": "கருமிளகு (தரம் பிரிக்கப்பட்ட மிளகு)",
+      "theni_hub_en": "Bodinayakanur, Megamalai, Periyakulam",
+      "theni_hub_ta": "போடி, மேகமலை, பெரியகுளம்",
+      "target_countries": ["USA", "Germany", "UK", "UAE", "Singapore"],
+      "export_ready_note_en": "Requires mechanical cleaning, moisture <= 11%, aflatoxin/piperine compliance, and Spices Board export registration.",
+      "export_ready_note_ta": "தூய்மைப்படுத்தி ஈரப்பதம் 11%க்குள் இருக்க வேண்டும்; நறுமண வாரிய சான்று மற்றும் அஃப்லாடாக்சின் பரிசோதனை தேவை.",
+      "authority_en": "Spices Board CRES + Phytosanitary + FSSAI",
+      "authority_ta": "நறுமணப் பொருட்கள் வாரிய CRES + தாவர சுகாதார சான்று + FSSAI",
+      "packaging_en": "25 kg / 50 kg multi-wall kraft paper or PP woven bags with moisture barrier.",
+      "packaging_ta": "25/50 கிலோ ஈரப்பதம் தடுக்கும் கைவினை காகிதப் பைகள்."
+    },
+    {
+      "id": "exp-coconut",
+      "category": "coconut",
+      "category_en": "Coconut Products",
+      "category_ta": "தேங்காய் பொருட்கள்",
+      "image": "images/coconut-paddy.jpg",
+      "name_en": "Coconut Products (Virgin Coconut Oil, Desiccated, Coir Pith)",
+      "name_ta": "தேங்காய் பொருட்கள் (தூய தேங்காய் எண்ணெய், துருவல், தென்னை நார் கட்டி)",
+      "theni_hub_en": "Periyakulam, Uthamapalayam, Bodinayakanur, Theni",
+      "theni_hub_ta": "பெரியகுளம், உத்தமபாளையம், போடி, தேனி",
+      "target_countries": ["USA", "Netherlands", "UAE", "South Korea", "Australia"],
+      "export_ready_note_en": "Value-added Virgin Coconut Oil and low-EC washed Coco Peat blocks command higher export margins than raw nuts.",
+      "export_ready_note_ta": "சாதாரண தேங்காயை விட சுத்தமான தேங்காய் எண்ணெய் மற்றும் உப்பு நீக்கிய கோகோ பீட் கட்டிகளுக்கு வெளிநாட்டில் அதிக தேவை உள்ளது.",
+      "authority_en": "Coconut Development Board / APEDA / Coir Board + FSSAI",
+      "authority_ta": "தென்னை வளர்ச்சி வாரியம் / APEDA / கயிறு வாரியம் + FSSAI",
+      "packaging_en": "Palletized 5 kg coco peat blocks or sealed food-grade drums/jars for coconut oil.",
+      "packaging_ta": "5 கிலோ கோகோ பீட் கட்டிகள் அல்லது சீல் செய்யப்பட்ட உணவுத் தர எண்ணெய் கேன்கள்."
+    },
+    {
+      "id": "exp-coffee",
+      "category": "coffee",
+      "category_en": "Coffee",
+      "category_ta": "காபி",
+      "image": "images/bodi-cardamom-hills.jpg",
+      "name_en": "Arabica Coffee (Washed / Parchment Beans)",
+      "name_ta": "அராபிகா காபி கொட்டை",
+      "theni_hub_en": "Megamalai (Highwavys) & Bodi Mettu Estates",
+      "theni_hub_ta": "மேகமலை (ஹைவேவிஸ்) & போடி மெட்டு",
+      "target_countries": ["Italy", "Germany", "Belgium", "UAE", "Japan"],
+      "export_ready_note_en": "Requires Coffee Board of India RCMC, moisture 10–12%, and defect grading.",
+      "export_ready_note_ta": "இந்திய காபி வாரிய RCMC பதிவு, 10–12% ஈரப்பதம் மற்றும் தரப் பிரிப்பு அவசியம்.",
+      "authority_en": "Coffee Board of India RCMC + Certificate of Origin",
+      "authority_ta": "இந்திய காபி வாரிய RCMC + தோற்றச் சான்றிதழ்",
+      "packaging_en": "60 kg food-grade jute/jute+GrainPro hermetic bags.",
+      "packaging_ta": "60 கிலோ காற்று புகாத உள்-உறை கொண்ட சணல் பைகள்."
+    },
+    {
+      "id": "exp-vegetables",
+      "category": "vegetables",
+      "category_en": "Fresh Vegetables",
+      "category_ta": "காய்கறிகள்",
+      "image": "images/vegetables-farm.jpg",
+      "name_en": "Vegetables (Small Onion, Tomato, Bhendi, Bitter Gourd)",
+      "name_ta": "காய்கறிகள் (சின்ன வெங்காயம், தக்காளி, வெண்டை, பாகற்காய்)",
+      "theni_hub_en": "Theni, Andipatti, Cumbum, Chinnamanur",
+      "theni_hub_ta": "தேனி, ஆண்டிபட்டி, கம்பம், சின்னமனூர்",
+      "target_countries": ["UAE", "Qatar", "Singapore", "Malaysia", "Sri Lanka"],
+      "export_ready_note_en": "Subject to DGFT export policy notifications (especially onions) and strict airline perishable cargo deadlines from Madurai/Trichy/Cochin.",
+      "export_ready_note_ta": "வெங்காய ஏற்றுமதி DGFT அரசு விதிகளுக்கு உட்பட்டது; மதுரை/திருச்சி/கொச்சி விமான சரக்கு மூலம் விரைவாக அனுப்ப வேண்டும்.",
+      "authority_en": "APEDA RCMC + DGFT Policy Check + Phytosanitary",
+      "authority_ta": "APEDA RCMC + DGFT விதிமுறை சரிபார்ப்பு + தாவர சுகாதார சான்று",
+      "packaging_en": "5 kg / 10 kg vented corrugated cartons or mesh bags (onions) with rapid pre-cooling.",
+      "packaging_ta": "5/10 கிலோ காற்றோட்டப் பெட்டிகள் அல்லது வலைப் பைகள் (வெங்காயம்)."
+    }
+  ],
+  "export_steps": [
+    {
+      "step": 1,
+      "title_en": "Obtain Business PAN & DGFT Importer-Exporter Code (IEC)",
+      "title_ta": "PAN & DGFT இறக்குமதி-ஏற்றுமதி குறியீடு (IEC) பெறுதல்",
+      "detail_en": "Register online on dgft.gov.in using business PAN, current bank account, and Aadhaar/DSC.",
+      "detail_ta": "dgft.gov.in தளத்தில் PAN மற்றும் வங்கி கணக்கு மூலம் ஆன்லைனில் IEC குறியீடு பெறவும்."
+    },
+    {
+      "step": 2,
+      "title_en": "Register RCMC with Commodity Board (APEDA / Spices Board)",
+      "title_ta": "சம்பந்தப்பட்ட வாரியத்தில் (APEDA / Spices Board) RCMC பதிவு",
+      "detail_en": "Fruits & vegetables require APEDA RCMC; Cardamom & Pepper require Spices Board CRES; Coffee requires Coffee Board.",
+      "detail_ta": "பழங்கள்/காய்கறிகளுக்கு APEDA; ஏலக்காய்/மிளகுக்கு நறுமண வாரிய CRES பதிவு கட்டாயம்."
+    },
+    {
+      "step": 3,
+      "title_en": "Meet Destination Quality, MRL & Packaging Standards",
+      "title_ta": "தர நிர்ணயம், பூச்சிக்கொல்லி எச்சம் (MRL) & பேக்கிங்",
+      "detail_en": "Grade produce at an approved packhouse, complete lab residue tests, and pack in food-grade export cartons.",
+      "detail_ta": "அங்கீகரிக்கப்பட்ட பேக்ஹவுஸில் தரம் பிரித்து, ஆய்வக சோதனை மற்றும் ஏற்றுமதி பேக்கிங் செய்யவும்."
+    },
+    {
+      "step": 4,
+      "title_en": "Obtain Phytosanitary Certificate & Certificate of Origin",
+      "title_ta": "தாவர சுகாதார சான்றிதழ் & தோற்றச் சான்றிதழ் பெறுதல்",
+      "detail_en": "Apply via DPPQS PQMS portal for Phytosanitary inspection and DGFT Common Digital Platform for Certificate of Origin.",
+      "detail_ta": "DPPQS தளம் மூலம் தாவர சுகாதார சான்றும், DGFT மூலம் நாட்டுத் தோற்றச் சான்றும் பெறவும்."
+    },
+    {
+      "step": 5,
+      "title_en": "Prepare the commercial invoice, packing list & origin evidence",
+      "title_ta": "வணிக விலைப்பட்டியல், பேக்கிங் பட்டியல் மற்றும் தோற்ற ஆவணங்களைத் தயாரிக்கவும்",
+      "detail_en": "Prepare accurate product description, quantity, value, HS code, package marks and Certificate of Origin where required. The importer may request additional product-specific records.",
+      "detail_ta": "பொருள் விவரம், அளவு, மதிப்பு, HS குறியீடு, பேக்கிங் குறியீடு மற்றும் தேவைப்பட்டால் தோற்றச் சான்றிதழைத் தயாரிக்கவும். இறக்குமதியாளர் கூடுதல் ஆவணங்களைக் கோரலாம்."
+    },
+    {
+      "step": 6,
+      "title_en": "Customs Clearance (ICEGATE) & Cold-Chain Dispatch",
+      "title_ta": "சுங்க அனுமதி (ICEGATE) & துறைமுக/விமான போக்குவரத்து",
+      "detail_en": "File the Shipping Bill through ICEGATE or an authorised customs broker. Arrange the applicable Bill of Lading or Air Waybill, insurance and temperature-controlled logistics where needed.",
+      "detail_ta": "ICEGATE அல்லது அங்கீகரிக்கப்பட்ட சுங்க முகவர் மூலம் Shipping Bill தாக்கல் செய்யவும். தேவைக்கேற்ப Bill of Lading அல்லது Air Waybill, காப்பீடு மற்றும் குளிர்சங்கிலி போக்குவரத்தை ஏற்பாடு செய்யவும்."
+    }
+  ],
+  "export_countries": [
+    {
+      "country_en": "UAE & GCC (Dubai, Saudi Arabia, Qatar, Oman)",
+      "country_ta": "ஐக்கிய அரபு அமீரகம் & வளைகுடா நாடுகள்",
+      "key_products_en": "Banana, Cardamom, Grapes, Mango, Small Onion, Vegetables",
+      "key_products_ta": "வாழை, ஏலக்காய், திராட்சை, மாம்பழம், வெங்காயம், காய்கறிகள்",
+      "requirements_en": "Phytosanitary Certificate, FSSAI/Halal (where applicable), Arabic/English shelf-life labeling, Certificate of Origin.",
+      "requirements_ta": "தாவர சுகாதார சான்று, அரபு/ஆங்கில லேபிள், காலாவதி தேதி மற்றும் தோற்றச் சான்றிதழ்."
+    },
+    {
+      "country_en": "European Union & United Kingdom",
+      "country_ta": "ஐரோப்பிய ஒன்றியம் & இங்கிலாந்து",
+      "key_products_en": "Residue-tested Grapes, Arabica Coffee, Black Pepper, Mango, Coco Peat",
+      "key_products_ta": "பூச்சிக்கொல்லி எச்சமற்ற திராட்சை, காபி, கருமிளகு, மாம்பழம், கோகோ பீட்",
+      "requirements_en": "Strict EU MRL lab compliance, GlobalG.A.P. traceability, APEDA GrapeNet/HortiNet certification.",
+      "requirements_ta": "கடுமையான EU MRL ஆய்வக சோதனை, GlobalG.A.P. மற்றும் APEDA GrapeNet சான்றிதழ்."
+    },
+    {
+      "country_en": "Singapore & Malaysia",
+      "country_ta": "சிங்கப்பூர் & மலேசியா",
+      "key_products_en": "Fresh Vegetables, Small Onion, Grapes, Mango, Cardamom, Pepper",
+      "key_products_ta": "பச்சைக் காய்கறிகள், சின்ன வெங்காயம், திராட்சை, மாம்பழம், ஏலக்காய்",
+      "requirements_en": "SFA / MAQIS phytosanitary permit, pest-free certification, cold-chain air/sea logistics via Madurai/Chennai/Tuticorin.",
+      "requirements_ta": "SFA / MAQIS தாவர சுகாதார அனுமதி மற்றும் பூச்சியற்ற சான்றிதழ்."
+    },
+    {
+      "country_en": "United States (USA)",
+      "country_ta": "அமெரிக்கா (USA)",
+      "key_products_en": "Cardamom, Black Pepper, Processed Coconut Products, Irradiated Mango",
+      "key_products_ta": "ஏலக்காய், கருமிளகு, தேங்காய் பொருட்கள், கதிர்வீச்சு நேர்த்தி மாம்பழம்",
+      "requirements_en": "US FDA Prior Notice & Facility Registration, USDA APHIS Phytosanitary / Irradiation treatment for fresh mango.",
+      "requirements_ta": "US FDA பதிவு & Prior Notice, மாம்பழத்திற்கு USDA APHIS கதிர்வீச்சு சிகிச்சை."
+    }
+  ],
+  "import_items": [
+    {
+      "id": "imp-fertilizers",
+      "category": "inputs",
+      "category_en": "Specialty Fertilizers",
+      "category_ta": "சிறப்பு உரங்கள்",
+      "image": "images/red-soil-field.jpg",
+      "name_en": "100% Water-Soluble & Specialty Fertilizers (Calcium Nitrate, SOP, NPK 19:19:19)",
+      "name_ta": "நீரில் கரையும் சிறப்பு உரங்கள் (கால்சியம் நைட்ரேட், SOP, NPK 19:19:19)",
+      "source_countries": ["Jordan", "Belgium", "Norway", "China", "Israel"],
+      "regulatory_en": "Must comply with Fertilizer Control Order (FCO 1985), Department of Fertilizers registration, and BIS/lab quality sampling at Indian port.",
+      "regulatory_ta": "இந்திய உரக் கட்டுப்பாட்டு ஆணை (FCO 1985) மற்றும் துறைமுக தரப் பரிசோதனைக்கு உட்பட்டது.",
+      "use_theni_en": "Used in drip fertigation for Cumbum Grapes, Banana, Tomato, and Cardamom.",
+      "use_theni_ta": "கம்பம் திராட்சை, வாழை, தக்காளி மற்றும் ஏலக்காய் சொட்டு நீர்ப் பாசனத்திற்குப் பயன்படுகிறது."
+    },
+    {
+      "id": "imp-seeds",
+      "category": "seeds",
+      "category_en": "Seeds & Planting Material",
+      "category_ta": "விதைகள் & நடவுப் பொருட்கள்",
+      "image": "images/vegetables-farm.jpg",
+      "name_en": "Imported Hybrid Vegetable Seeds & Tissue-Culture Planting Material",
+      "name_ta": "இறக்குமதி செய்யப்பட்ட வீரிய ஒட்டு காய்கறி விதைகள் & திசு வளர்ப்பு கன்றுகள்",
+      "source_countries": ["Netherlands", "Thailand", "Taiwan", "Israel", "Japan"],
+      "regulatory_en": "Strictly governed by Plant Quarantine (Regulation of Import into India) Order 2003; requires advance DPPQS Import Permit + Pest Risk Analysis.",
+      "regulatory_ta": "தாவரத் தனிமைப்படுத்தல் ஆணை 2003-ன் கீழ் முன்கூட்டியே DPPQS இறக்குமதி அனுமதி (Import Permit) கட்டாயம்.",
+      "use_theni_en": "High-yielding greenhouse/drip vegetable hybrids and disease-free elite planting lines.",
+      "use_theni_ta": "அதிக மகசூல் தரும் காய்கறி ரகங்கள் மற்றும் நோயற்ற நடவு கன்றுகள்."
+    },
+    {
+      "id": "imp-machinery",
+      "category": "machinery",
+      "category_en": "Agri Machinery & Cold Chain",
+      "category_ta": "வேளாண் இயந்திரங்கள் & குளிர்பதனம்",
+      "image": "images/farmers-working.jpg",
+      "name_en": "Brush Cutters, Precision Sprayers, Fruit Graders & Cold-Room Compressors",
+      "name_ta": "களை வெட்டும் கருவி, நவீன தெளிப்பான்கள், தரம் பிரிக்கும் இயந்திரம் & குளிர்பதனக் கருவிகள்",
+      "source_countries": ["Japan", "Germany", "Italy", "South Korea", "China"],
+      "regulatory_en": "Requires IEC, HSN classification under Customs Tariff, BIS/safety compliance where notified, and IGST/Customs duty payment via ICEGATE.",
+      "regulatory_ta": "IEC குறியீடு, HSN வகைப்பாடு, BIS தரம் (தேவையானவற்றுக்கு) மற்றும் ICEGATE சுங்க வரி செலுத்துதல் அவசியம்.",
+      "use_theni_en": "Used across Bodi cardamom estates, Periyakulam mango packhouses, and Cumbum grape cold rooms.",
+      "use_theni_ta": "போடி ஏலக்காய் தோட்டங்கள், பெரியகுளம் மா பேக்ஹவுஸ் மற்றும் கம்பம் குளிர்பதனக் கிடங்குகளில் பயன்படுகிறது."
+    },
+    {
+      "id": "imp-irrigation",
+      "category": "irrigation",
+      "category_en": "Irrigation Equipment",
+      "category_ta": "பாசனக் கருவிகள்",
+      "image": "images/farmers-working.jpg",
+      "name_en": "Drip irrigation filters, emitters, valves and fertigation units",
+      "name_ta": "சொட்டுநீர் வடிகட்டிகள், நீர்வெளியீட்டுக் கருவிகள், வால்வுகள் மற்றும் உரப்பாசன அலகுகள்",
+      "source_countries": ["Israel", "Netherlands", "Italy", "Japan"],
+      "regulatory_en": "Indicative equipment category only. Check HS classification, applicable BIS/QCO requirements, electrical safety rules, customs duty and any product-specific import restrictions before ordering.",
+      "regulatory_ta": "குறிப்புக்கான கருவி வகை மட்டுமே. ஆர்டருக்கு முன் HS வகைப்பாடு, பொருந்தும் BIS/QCO விதிகள், மின்சாரப் பாதுகாப்பு, சுங்கவரி மற்றும் கட்டுப்பாடுகளைச் சரிபார்க்கவும்.",
+      "use_theni_en": "Potential use in water-efficient horticulture and fertigation; confirm compatibility and after-sales support before purchase.",
+      "use_theni_ta": "நீர் சேமிப்பு தோட்டக்கலை மற்றும் உரப்பாசனத்தில் பயன்படக்கூடும்; வாங்குவதற்கு முன் பொருத்தம் மற்றும் சேவை வசதியை உறுதிப்படுத்தவும்."
+    },
+    {
+      "id": "imp-technology",
+      "category": "technology",
+      "category_en": "Agricultural Technology",
+      "category_ta": "வேளாண் தொழில்நுட்பம்",
+      "image": "images/vegetables-farm.jpg",
+      "name_en": "Soil moisture sensors, greenhouse controllers and post-harvest monitoring equipment",
+      "name_ta": "மண் ஈரப்பத உணரிகள், பசுமைக்குடில் கட்டுப்படுத்திகள் மற்றும் அறுவடைக்குப் பிந்தைய கண்காணிப்புக் கருவிகள்",
+      "source_countries": ["Japan", "Netherlands", "Germany", "Israel"],
+      "regulatory_en": "Indicative category only. Check HS classification, wireless/electrical approvals where applicable, BIS/QCO notifications, data/security requirements, and customs rules for the exact device.",
+      "regulatory_ta": "குறிப்புக்கான வகை மட்டுமே. குறிப்பிட்ட கருவிக்கு HS வகைப்பாடு, வயர்லெஸ்/மின்சார அனுமதி, BIS/QCO அறிவிப்பு மற்றும் சுங்க விதிகளைச் சரிபார்க்கவும்.",
+      "use_theni_en": "Potential for irrigation scheduling, protected cultivation and storage monitoring; supplier and product certifications are not verified here.",
+      "use_theni_ta": "பாசன நேரம், பாதுகாக்கப்பட்ட சாகுபடி மற்றும் சேமிப்பு கண்காணிப்புக்கு பயன்படலாம்; சப்ளையர் அல்லது சான்றிதழ்கள் இங்கு சரிபார்க்கப்படவில்லை."
+    },
+    {
+      "id": "imp-crop-protection",
+      "category": "crop-protection",
+      "category_en": "Crop Protection Products (Regulated)",
+      "category_ta": "பயிர் பாதுகாப்புப் பொருட்கள் (கட்டுப்பாட்டுக்குட்பட்டவை)",
+      "image": "images/vegetables-farm.jpg",
+      "name_en": "Crop protection products — import only where registered and specifically permitted",
+      "name_ta": "பயிர் பாதுகாப்புப் பொருட்கள் — பதிவு செய்யப்பட்டு தனிப்பட்ட அனுமதி உள்ளபோது மட்டுமே இறக்குமதி",
+      "source_countries": ["Japan", "Germany", "Netherlands"],
+      "regulatory_en": "Not freely importable. Pesticide imports and use are subject to CIB&RC registration and applicable Indian law; verify the exact active ingredient, formulation, registration, licence and current DGFT policy before any transaction.",
+      "regulatory_ta": "சுதந்திரமாக இறக்குமதி செய்ய இயலாது. பூச்சிக்கொல்லிகள் CIB&RC பதிவு மற்றும் இந்திய சட்டங்களுக்கு உட்பட்டவை; எந்தப் பரிவர்த்தனைக்கும் முன் செயற்பொருள், கலவை, உரிமம் மற்றும் DGFT கொள்கையைச் சரிபார்க்கவும்.",
+      "use_theni_en": "No product is endorsed. Obtain advice from the competent authority and a qualified agronomist before considering regulated crop-protection inputs.",
+      "use_theni_ta": "எந்தப் பொருளும் இங்கு அங்கீகரிக்கப்படவில்லை. கட்டுப்பாட்டுக்குட்பட்ட பயிர் பாதுகாப்புப் பொருளைப் பரிசீலிப்பதற்கு முன் அதிகாரி மற்றும் தகுதியான வேளாண் நிபுணரை அணுகவும்."
+    }
+  ],
+  "import_steps": [
+    {
+      "step": 1,
+      "title_en": "Register IEC & Verify DGFT ITC(HS) Import Policy",
+      "title_ta": "IEC பதிவு & DGFT ITC(HS) இறக்குமதி விதி சரிபார்ப்பு",
+      "detail_en": "Check whether the HSN code is Free, Restricted (needs DGFT license), or Canalized.",
+      "detail_ta": "பொருளின் HSN குறியீடு சுதந்திர இறக்குமதியா அல்லது கட்டுப்படுத்தப்பட்டதா எனச் சரிபார்க்கவும்."
+    },
+    {
+      "step": 2,
+      "title_en": "Obtain Prior DPPQS Import Permit / FCO / CIB&RC Approval",
+      "title_ta": "முன்கூட்டியே DPPQS / FCO / CIB&RC அனுமதி பெறுதல்",
+      "detail_en": "Seeds/plants need DPPQS PQMS Import Permit BEFORE shipment; fertilizers need FCO listing; agrochemicals need CIB&RC registration.",
+      "detail_ta": "விதை/செடிகளுக்கு அனுப்புவதற்கு முன்பே DPPQS அனுமதி; உரங்களுக்கு FCO ஒப்புதல் அவசியம்."
+    },
+    {
+      "step": 3,
+      "title_en": "Collect Origin Country Phytosanitary & Analysis Certificates",
+      "title_ta": "ஏற்றுமதி நாட்டின் தாவர சுகாதார & தரச் சான்று பெறுதல்",
+      "detail_en": "Supplier must provide Phytosanitary Certificate, Certificate of Origin, Invoice, Packing List, and COA.",
+      "detail_ta": "விநியோகஸ்தரிடமிருந்து தாவர சுகாதார சான்று, தோற்றச் சான்று மற்றும் தரப் பரிசோதனை அறிக்கை பெறவும்."
+    },
+    {
+      "step": 4,
+      "title_en": "File Bill of Entry on ICEGATE & Complete Quarantine Inspection",
+      "title_ta": "ICEGATE-ல் Bill of Entry தாக்கல் & தனிமைப்படுத்தல் ஆய்வு",
+      "detail_en": "Clear Customs duties/IGST and undergo mandatory Plant Quarantine / port lab inspection at Chennai/Tuticorin/Kochi.",
+      "detail_ta": "சுங்க வரி செலுத்தி சென்னை/தூத்துக்குடி/கொச்சி துறைமுகத்தில் ஆய்வு அனுமதி பெறவும்."
+    },
+    {
+      "step": 5,
+      "title_en": "Arrange the transport document and complete clearance",
+      "title_ta": "போக்குவரத்து ஆவணத்தை ஏற்பாடு செய்து சுங்க அனுமதியை முடிக்கவும்",
+      "detail_en": "Obtain the Bill of Lading for sea freight or Air Waybill for air freight, submit applicable customs declarations, and retain the assessment and release records.",
+      "detail_ta": "கடல் சரக்குக்கு Bill of Lading அல்லது விமான சரக்குக்கு Air Waybill பெற்று, பொருந்தும் சுங்க அறிவிப்புகளைத் தாக்கல் செய்து அனுமதி ஆவணங்களைப் பாதுகாக்கவும்."
+    }
+  ],
+  "authorities": [
+    {
+      "name_en": "APEDA (Agricultural & Processed Food Products Export Development Authority)",
+      "name_ta": "APEDA - வேளாண் & பதப்படுத்தப்பட்ட உணவு ஏற்றுமதி மேம்பாட்டு ஆணையம்",
+      "scope_en": "Fresh fruits (Banana, Grapes, Mango), vegetables, cereals, and processed foods.",
+      "scope_ta": "பழங்கள் (வாழை, திராட்சை, மா), காய்கறிகள் மற்றும் பதப்படுத்தப்பட்ட உணவுப் பொருட்கள்.",
+      "url": "https://apeda.gov.in/"
+    },
+    {
+      "name_en": "Spices Board India – Regional Office, Bodinayakanur",
+      "name_ta": "நறுமணப் பொருட்கள் வாரியம் – மண்டல அலுவலகம், போடிநாயக்கனூர்",
+      "scope_en": "Cardamom, Black Pepper, Turmeric & Chillies exporter registration (CRES) and auction support.",
+      "scope_ta": "ஏலக்காய், கருமிளகு, மஞ்சள் & மிளகாய் ஏற்றுமதி பதிவு (CRES) மற்றும் ஏல மைய உதவி.",
+      "url": "https://www.indianspices.com/"
+    },
+    {
+      "name_en": "DGFT (Directorate General of Foreign Trade) – Madurai Regional Authority",
+      "name_ta": "DGFT (வெளிநாட்டு வர்த்தக இயக்குநரகம்) – மதுரை மண்டல அலுவலகம்",
+      "scope_en": "Importer-Exporter Code (IEC), export-import policy, and Certificate of Origin portal.",
+      "scope_ta": "இறக்குமதி-ஏற்றுமதி குறியீடு (IEC), வர்த்தக விதிகள் மற்றும் தோற்றச் சான்றிதழ்.",
+      "url": "https://www.dgft.gov.in/"
+    },
+    {
+      "name_en": "Indian Customs (ICEGATE) & Plant Quarantine (DPPQS)",
+      "name_ta": "இந்திய சுங்கத் துறை (ICEGATE) & தாவரத் தனிமைப்படுத்தல் (DPPQS)",
+      "scope_en": "Shipping Bills, Bills of Entry, Phytosanitary Certificates & Import Permits.",
+      "scope_ta": "சுங்க அனுமதி, தாவர சுகாதார சான்றிதழ் & இறக்குமதி அனுமதிகள்.",
+      "url": "https://www.icegate.gov.in/"
+    }
+  ],
+  "faqs": [
+    {
+      "q_en": "Can an individual farmer or FPO in Theni export bananas or grapes directly?",
+      "q_ta": "தேனியில் உள்ள ஒரு தனி விவசாயி அல்லது FPO நேரடியாக வாழை அல்லது திராட்சையை ஏற்றுமதி செய்யலாமா?",
+      "a_en": "Yes. Individual proprietors, partnerships, or Farmer Producer Organizations (FPOs) can obtain an IEC from DGFT and APEDA RCMC, or supply through an APEDA-registered packhouse/merchant exporter while learning quality & MRL standards.",
+      "a_ta": "ஆம். தனிநபர் அல்லது உழவர் உற்பத்தியாளர் நிறுவனங்கள் (FPO) DGFT-ல் IEC மற்றும் APEDA-வில் RCMC பதிவு பெற்று ஏற்றுமதி செய்யலாம்; அல்லது பதிவு பெற்ற ஏற்றுமதியாளர்கள் மூலம் அனுப்பலாம்."
+    },
+    {
+      "q_en": "Which airport and sea port are closest to Theni District for export cargo?",
+      "q_ta": "தேனி மாவட்டத்திற்கு அருகிலுள்ள ஏற்றுமதி விமான நிலையம் மற்றும் துறைமுகம் எவை?",
+      "a_en": "Madurai International Airport (perishable air cargo, ~75 km) and Tuticorin / V.O. Chidambaranar Port (reefer sea containers, ~215 km), alongside Kochi & Chennai ports.",
+      "a_ta": "மதுரை சர்வதேச விமான நிலையம் (~75 கி.மீ) மற்றும் தூத்துக்குடி துறைமுகம் (~215 கி.மீ) மிக அருகில் உள்ளன; கொச்சி மற்றும் சென்னை துறைமுகங்களும் பயன்படுகின்றன."
+    },
+    {
+      "q_en": "Can anyone import hybrid seeds or saplings directly without a permit?",
+      "q_ta": "அனுமதி இல்லாமல் வெளிநாட்டு விதைகள் அல்லது கன்றுகளை நேரடியாக இறக்குமதி செய்யலாமா?",
+      "a_en": "No. Under India's Plant Quarantine Order 2003, importing seeds or planting material without an advance DPPQS Import Permit and origin Phytosanitary Certificate is prohibited and can be seized at Customs.",
+      "a_ta": "இல்லை. 2003 தாவரத் தனிமைப்படுத்தல் சட்டப்படி முன்கூட்டியே DPPQS இறக்குமதி அனுமதி மற்றும் தாவர சுகாதார சான்றிதழ் இல்லாமல் விதை/கன்றுகளை இறக்குமதி செய்யக் கூடாது."
+    }
+  ]
+}
